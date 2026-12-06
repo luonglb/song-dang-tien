@@ -100,7 +100,7 @@ Nguyên văn của Cục Quản lý Ứng phó Khẩn cấp Bắc Kinh là "đ�
 
 ## 6. Những thứ không cần mua
 
-- **Máy khử rung tim tự động (AED) dùng ở nhà.** Một máy tới hơn 10.000 nhân dân tệ. Lại không có bằng chứng ủng hộ việc gia đình tự mua một máy. Khi ngừng tim, việc phải làm là ép tim ngay, nhờ người gọi 120, đồng thời tới nơi công cộng gần nhất lấy máy AED, xem chương 13 mục 1
+- **Máy khử rung tim tự động (AED) dùng ở nhà.** Một máy tới hơn 10.000 nhân dân tệ. Lại không có bằng chứng ủng hộ việc gia đình tự mua một máy. Khi ngừng tim, việc phải làm là ép tim ngay, nhờ người gọi 115 (ở Trung Quốc là 120), đồng thời tới nơi công cộng gần nhất lấy máy AED, xem chương 13 mục 1
 - **"Mặt nạ chữa cháy", "mặt nạ phòng độc" không có dấu CCC.** 消防法 (Luật Phòng cháy, chữa cháy Trung Quốc) Điều 24 quy định, sản phẩm phòng cháy thuộc phạm vi chứng nhận sản phẩm bắt buộc "phải được tổ chức chứng nhận có tư cách pháp định chứng nhận đạt theo yêu cầu bắt buộc của tiêu chuẩn quốc gia, tiêu chuẩn ngành thì mới được sản xuất, bán, sử dụng". Tức là chưa qua chứng nhận thì không được bán cũng không được dùng. Ngoài ra, hộp lọc độc dùng trong công nghiệp phòng chất độc trong xưởng, không phải một chuyện với khói đám cháy
 - **"Túi quà khẩn cấp" trọn bộ.** Loại túi này phần lớn lấy đèn pin rẻ tiền và khẩu trang cho đủ số. Mua riêng bình chữa cháy, chăn chữa cháy, mặt nạ và túi sơ cứu vừa rẻ hơn, vừa dễ kiểm từng món có chứng nhận không
 - **Tích trữ thức ăn và nước quá ba ngày.** Danh sách chính thức tính theo mỗi người 3 ngày. Phần trữ dư cuối cùng phần lớn để tới hết hạn rồi vứt, xem chương 5 mục 24 (đừng tích trữ hàng vì đợt khuyến mãi lớn)

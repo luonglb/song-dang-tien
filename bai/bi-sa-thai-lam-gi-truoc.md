@@ -83,7 +83,7 @@ Những việc phải làm sau khi bị cắt giảm, bị cho nghỉ nằm rả
 3. Nhận hết trợ cấp thất nghiệp mà chưa tìm được việc thì đừng để trống bảo hiểm y tế. Bảo hiểm y tế cư dân (Trung Quốc) tự đóng theo năm được; đứt rồi đóng lại thì có 3 tháng đi khám không được thanh toán. Xem chương 7 mục 9 (bảo hiểm y tế cư dân).
 4. Bảo hiểm hưu trí (Trung Quốc) bị đứt không bị xoá về không, tính theo số năm cộng dồn. Không cần bỏ tiền tìm người đóng hộ. Xem chương 7 mục 18 (bảo hiểm xã hội bị đứt quãng).
 5. Thu nhập trong nhà rớt xuống dưới ngưỡng mức sống tối thiểu ở địa phương thì xin trợ cấp mức sống tối thiểu (Trung Quốc). Xem chương 7 mục 7 (xin trợ cấp mức sống tối thiểu).
-6. Chịu không nổi, muốn tìm người nói chuyện thì gọi 12356, miễn phí. Xem chương 29 mục 11 (gọi 12356).
+6. Chịu không nổi, muốn tìm người nói chuyện thì gọi 12356 (số của Trung Quốc), miễn phí. Xem chương 29 mục 11 (gọi 12356).
 7. Khoản tiền còn chưa đòi được thì canh chừng mốc đủ 1 năm kể từ khi nghỉ việc. Xem chương 8 mục 19 (trọng tài lao động 1 năm).
 
 > **🇻🇳 Ở Việt Nam**

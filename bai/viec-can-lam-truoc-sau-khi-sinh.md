@@ -45,7 +45,7 @@ Cả cuốn sách chia chương theo chủ đề, nên chuyện mang thai, sinh 
 
 ## 3. Khi nhập viện sinh
 
-1. Vỡ ối thì nằm xuống ngay tại chỗ, kê cao mông, gọi 120, đừng đi lại. Xem chương 27 mục 8 (vỡ ối).
+1. Vỡ ối thì nằm xuống ngay tại chỗ, kê cao mông, gọi 115 (ở Trung Quốc là 120), đừng đi lại. Xem chương 27 mục 8 (vỡ ối).
 2. Con sinh ra, trong giờ đầu tiên bắt đầu cho bú. Xem chương 20 mục 4 (chỉ cho bú mẹ).
 3. Trong vòng 24 giờ sau sinh tiêm mũi vắc-xin viêm gan B đầu tiên. Mẹ có kháng nguyên bề mặt viêm gan B dương tính thì con tiêm thêm cùng lúc globulin miễn dịch viêm gan B. Xem chương 20 mục 2 (mũi vắc-xin viêm gan B đầu tiên).
 4. Mũi vitamin K nhất định phải tiêm. Sinh ở nhà hoặc ở cơ sở không chính quy thì chủ động hỏi một câu. Xem chương 20 mục 7 (mũi tiêm vitamin K).

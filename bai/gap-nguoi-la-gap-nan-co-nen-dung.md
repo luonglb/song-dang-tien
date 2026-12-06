@@ -13,7 +13,7 @@
 | | Bỏ đi | Dừng lại nhưng không đụng vào | Dừng lại và giúp đến cùng |
 | --- | --- | --- | --- |
 | Có hợp pháp không | Hợp pháp. Người thường không có nghĩa vụ cứu người lạ, 刑法 (Bộ luật Hình sự Trung Quốc) cũng không có tội danh "thấy mà không cứu". Đây là ở Trung Quốc, các nước như Đức thì khác, xem phần dưới | Hợp pháp | Hợp pháp |
-| Thời gian | 0 | Vài phút. Gọi 120 sẽ để lại số điện thoại của bạn | Mất từ nửa ngày trở lên, có thể phải theo đến bệnh viện |
+| Thời gian | 0 | Vài phút. Gọi 115 (ở Trung Quốc là 120) sẽ để lại số điện thoại của bạn | Mất từ nửa ngày trở lên, có thể phải theo đến bệnh viện |
 | Khả năng sau này bị tìm đến tận nơi | Thấp nhất | Bạn chính là người đã để lại số điện thoại | Cao nhất |
 | Cái lợi người kia nhận được | 0 | Xe cấp cứu đến sớm hơn | Lớn nhất |
 
@@ -38,7 +38,7 @@
 
 **Sáu, clip bị chia sẻ khắp nơi, rồi bị chửi.** Clip đã lan đi thì phần bình luận không do bạn quản nữa. Những cách bạn tự làm được nằm trong 网络暴力信息治理规定 (Quy định quản lý thông tin bạo lực mạng Trung Quốc) (có hiệu lực từ 1/8/2024). Nền tảng phải cung cấp cho bạn các cài đặt bảo vệ sau: chặn người lạ hoặc một người chỉ định, giới hạn ai thấy được thông tin của mình. Bạn còn có thể cấm người khác chia sẻ lại hoặc bình luận, chỉ nhận tin nhắn riêng từ bạn bè, hoặc không nhận tin nhắn riêng của ai cả (Điều 23). Nền tảng phải có chức năng lấy chứng cứ một chạm, để lưu lại những nội dung chửi bạn (Điều 25). Nền tảng phải đặt một lối tố cáo nhanh riêng ở vị trí dễ thấy (Điều 26). Nền tảng phát hiện có dấu hiệu phạm pháp thì phải kịp thời báo cơ quan công an (Trung Quốc) và cung cấp manh mối (Điều 15). Tự mình giữ chứng cứ và báo công an thế nào, xem chương 8 mục 37 (bị bạo lực mạng: bật chế độ bảo vệ và giữ chứng cứ trước).
 
-**Bảy, khi không chịu nổi nữa.** Sáu lớp trên đều có thể lấy điều luật ra đối phó, lớp thứ bảy thì không. Bị vây công mãi thì ảnh hưởng đến tinh thần lớn đến đâu, ở Trung Quốc không có số liệu đáng tin để trích dẫn. Cuốn sách này không đưa số, chỉ đưa một lối thoát: đường dây hỗ trợ tâm lý 12356, xem chương 1 mục 25.
+**Bảy, khi không chịu nổi nữa.** Sáu lớp trên đều có thể lấy điều luật ra đối phó, lớp thứ bảy thì không. Bị vây công mãi thì ảnh hưởng đến tinh thần lớn đến đâu, ở Trung Quốc không có số liệu đáng tin để trích dẫn. Cuốn sách này không đưa số, chỉ đưa một lối thoát: đường dây hỗ trợ tâm lý 12356 (số của Trung Quốc), xem chương 1 mục 25.
 
 > **🇻🇳 Ở Việt Nam**
 > - Người báo tin về tội phạm có quyền yêu cầu giữ bí mật việc báo tin và bảo vệ mình khi bị đe doạ, nhưng phải có mặt khi cơ quan có thẩm quyền yêu cầu (Điều 56 khoản 1 điểm a, khoản 2 Bộ luật Tố tụng hình sự 2015).
@@ -63,7 +63,7 @@
 ## Đã quyết định dừng lại thì làm thế nào đỡ phiền nhất
 
 1. **Đừng tự tay khiêng, đỡ.** Điểm này không có đáp án thứ hai. Lý do nằm ở y học: cố đỡ có thể làm nặng thêm xuất huyết não, cũng có thể làm nặng thêm tổn thương cột sống. Về luật thì không cần lo: thiệt hại gây ra trong lúc cứu người, Điều 184 民法典 (Bộ luật Dân sự Trung Quốc) đã miễn rồi.
-2. Đứng cách ra một chút gọi họ một tiếng, xem có thở bình thường không. Gọi không thưa, không thở bình thường thì ấn ngực thật mạnh, xem chương 13 mục 1. Thở bình thường thì ở nguyên tại chỗ gọi 120, báo rõ vị trí.
+2. Đứng cách ra một chút gọi họ một tiếng, xem có thở bình thường không. Gọi không thưa, không thở bình thường thì ấn ngực thật mạnh, xem chương 13 mục 1. Thở bình thường thì ở nguyên tại chỗ gọi 115 (ở Trung Quốc là 120), báo rõ vị trí.
 3. Kéo thêm một người đi đường cùng làm, đồng thời mở điện thoại quay lại. Có người làm chứng, lại có video, còn hơn sau này cãi nhau với người ta.
 4. Đừng một mình khiêng họ lên xe, cũng đừng tự ứng tiền đưa họ đi viện. Bước này tốn tiền nhất, sau này cũng khó kết thúc nhất.
 5. Bạn cứu người mà bản thân bị thương, hoặc mất tiền. Muốn đòi lại số tiền này, xem chương 13 mục 39 (cứu người mà bị thương, mất tiền thì làm sao).
