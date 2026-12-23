@@ -40,8 +40,10 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 - **Ghi chú:** "Theo đuổi tới cùng sẽ làm người ta cảm động" không có nghiên cứu nào ủng hộ, còn tạm giữ và lệnh cấm tiếp xúc thì giấy trắng mực đen. Hồ sơ vi phạm loại này được niêm phong, không cung cấp hay công khai cho cơ quan, cá nhân thông thường, nhưng các cơ quan liên quan được tra theo quy định nhà nước. Luật xét bạn có nhiều lần quấy rầy, đeo bám, theo dõi, làm ảnh hưởng tới cuộc sống bình thường của người kia hay không, không xét bạn nghĩ gì. Người ta đã nói rõ từ chối mà bạn vẫn tiếp tục là trường hợp dễ bị coi là quấy rầy nhất, câu này là nhận định của tác giả (gốc)
 
 > **🇻🇳 Ở Việt Nam**
-> - ⚠️ Chưa kiểm chứng: Việt Nam xử phạt hành chính hành vi nhắn tin quấy rối, đeo bám, theo dõi người khác theo điều khoản nào và mức bao nhiêu. Nghị định 144/2021/NĐ-CP (an ninh, trật tự) có báo chí đưa tin đã được thay bằng Nghị định 282/2025/NĐ-CP từ 15/12/2025; quấy rối qua mạng, điện thoại có thể thuộc nghị định về viễn thông, an ninh mạng. Chưa đọc được văn bản gốc.
+> - Dùng tin nhắn, mạng, thông tin số để **đe doạ, quấy rối**, vu khống, xúc phạm người khác: cá nhân bị phạt **5–10 triệu đồng** (Nghị định 174/2026/NĐ-CP, hiệu lực 01/7/2026, Điều 96 khoản 3 điểm g; nghị định ghi mức cho tổ chức, cá nhân bằng một nửa).
+> - ⚠️ Chưa kiểm chứng: mức phạt riêng cho việc đeo bám, theo dõi ngoài đời.
 > - Bị đe doạ, theo dõi thật sự thì báo **113** hoặc công an xã, phường nơi gần nhất; giữ lại tin nhắn, ảnh chụp màn hình làm chứng cứ.
+> *Nguồn VN:* [Nghị định 174/2026/NĐ-CP, Điều 4 khoản 3, Điều 96 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-174-2026-nd-cp-469616.htm) · *Kiểm chứng ngày 24/12/2026*
 
 ### 3. Muốn biết người ta có thích mình không, nhìn hành động chứ đừng đoán "tín hiệu": ai chủ động, ai sắp xếp, ai theo tiếp
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=中 口径=时间 -->
@@ -175,7 +177,8 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 > - Hai bên nộp tờ khai đăng ký kết hôn và **cùng có mặt**; đủ điều kiện thì ghi vào Sổ hộ tịch và trao Giấy chứng nhận kết hôn ngay; cần xác minh thì không quá 5 ngày làm việc (Điều 18 Luật Hộ tịch 2014).
 > - Tuổi kết hôn: nam từ đủ 20, nữ từ đủ 18; Nhà nước không thừa nhận hôn nhân cùng giới (Điều 8 Luật Hôn nhân và gia đình 2014).
 > - ⚠️ Chưa kiểm chứng: danh sách giấy tờ phải xuất trình hiện nay (căn cước, giấy xác nhận tình trạng hôn nhân khi nào còn phải nộp) sau các thay đổi về dữ liệu dân cư và chính quyền hai cấp năm 2025.
-> *Nguồn VN:* [Luật Hộ tịch 2014 Điều 11](https://hethongphapluat.com/luat-ho-tich-2014/dieu-11) · [Điều 18](https://hethongphapluat.com/luat-ho-tich-2014/dieu-18) · [Luật HN&GĐ 2014 Điều 8](https://hethongphapluat.com/luat-hon-nhan-va-gia-dinh-2014/dieu-8) · *Kiểm chứng ngày 03/11/2026*
+> - Từ **01/3/2027**, Luật Hộ tịch mới (số 03/2026/QH16) thay Luật Hộ tịch 2014: hai bên vẫn phải **có mặt** để ký (Điều 16 khoản 3). Kết hôn sau mốc này thì hỏi lại xã, phường về thủ tục, lệ phí.
+> *Nguồn VN:* [Luật Hộ tịch 2014 Điều 11](https://hethongphapluat.com/luat-ho-tich-2014/dieu-11) · [Điều 18](https://hethongphapluat.com/luat-ho-tich-2014/dieu-18) · [Luật HN&GĐ 2014 Điều 8](https://hethongphapluat.com/luat-hon-nhan-va-gia-dinh-2014/dieu-8) · [Luật Hộ tịch 03/2026/QH16, Điều 16 (Công báo)](https://congbao.chinhphu.vn/van-ban/luat-so-03-2026-qh16-469530.htm) · *Kiểm chứng ngày 24/12/2026* (Luật 03/2026), 03/11/2026 (phần còn lại)
 
 ### 14. Khám sức khoẻ trước hôn nhân một lần; có bệnh nặng thì bắt buộc phải nói thật với người kia trước khi đăng ký
 <!-- 成本标签: 钱=少 时间=少 毅力=否 收益=中 口径=死亡率 -->
@@ -190,7 +193,7 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 > **🇻🇳 Ở Việt Nam**
 > - Luật Hôn nhân và gia đình 2014 **không có** căn cứ huỷ kết hôn riêng vì giấu bệnh như Trung Quốc. Toà chỉ huỷ kết hôn trái pháp luật khi vi phạm điều kiện kết hôn ở Điều 8; người bị **lừa dối kết hôn** được tự mình yêu cầu toà huỷ (Điều 10 khoản 1).
 > - ⚠️ Chưa kiểm chứng: cố ý giấu bệnh nặng (ví dụ nhiễm HIV) có được coi là "lừa dối kết hôn" theo hướng dẫn hiện hành của Hội đồng Thẩm phán Toà án nhân dân tối cao hay không; và quy định hiện hành về khám sức khoẻ trước hôn nhân (có miễn phí không, ở đâu).
-> - Thủ tục đăng ký kết hôn ở Điều 18 Luật Hộ tịch 2014 chỉ nói nộp tờ khai và hai bên cùng có mặt, không nhắc tới giấy khám sức khoẻ trước hôn nhân.
+> - Thủ tục đăng ký kết hôn ở Điều 18 Luật Hộ tịch 2014 chỉ nói nộp tờ khai và hai bên cùng có mặt, không nhắc tới giấy khám sức khoẻ trước hôn nhân. Luật này được thay bằng Luật Hộ tịch 03/2026/QH16 từ 01/3/2027.
 > *Nguồn VN:* [Luật HN&GĐ 2014 Điều 10](https://hethongphapluat.com/luat-hon-nhan-va-gia-dinh-2014/dieu-10) · [Điều 8](https://hethongphapluat.com/luat-hon-nhan-va-gia-dinh-2014/dieu-8) · [Luật Hộ tịch 2014 Điều 18](https://hethongphapluat.com/luat-ho-tich-2014/dieu-18) · *Kiểm chứng ngày 03/11/2026*
 
 ### 15. Tính chi phí rút lui: ly hôn thuận tình có 30 ngày cân nhắc, ly hôn qua kiện có điều kiện theo luật

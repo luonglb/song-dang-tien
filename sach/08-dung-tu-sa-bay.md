@@ -468,8 +468,8 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 > **🇻🇳 Ở Việt Nam**
 > - Luật Doanh nghiệp 2020 Điều 12 khoản 1: người đại diện theo pháp luật là người thay mặt doanh nghiệp thực hiện quyền, nghĩa vụ phát sinh từ giao dịch, và đứng tên doanh nghiệp làm nguyên đơn, bị đơn trước Trọng tài, Toà án.
 > - Điều 13: người đại diện theo pháp luật phải làm việc trung thực, cẩn trọng, trung thành với lợi ích doanh nghiệp, và **chịu trách nhiệm cá nhân** với thiệt hại cho doanh nghiệp do vi phạm các trách nhiệm này. "Chỉ đứng tên" không làm mất các trách nhiệm đó.
-> - ⚠️ Chưa kiểm chứng: Luật Doanh nghiệp đã được sửa đổi năm 2025, chưa đối chiếu hai điều trên với bản mới; người đại diện theo pháp luật của doanh nghiệp nợ thuế có bị tạm hoãn xuất cảnh không; thủ tục rút tên khỏi vị trí người đại diện.
-> *Nguồn VN:* [Luật Doanh nghiệp 2020 Điều 12](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-12) · [Điều 13](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-13) · *Kiểm chứng ngày 03/11/2026*
+> - ⚠️ Chưa kiểm chứng: người đại diện theo pháp luật của doanh nghiệp nợ thuế có bị tạm hoãn xuất cảnh không; thủ tục rút tên khỏi vị trí người đại diện.
+> *Nguồn VN:* [Luật Doanh nghiệp 2020 Điều 12](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-12) · [Điều 13](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-13) · [Luật 76/2025/QH15, Điều 1 khoản 4 (sửa Điều 13 khoản 2) (Công báo)](https://congbao.chinhphu.vn/van-ban/luat-so-76-2025-qh15-45505.htm) · *Kiểm chứng ngày 24/12/2026* (phần sửa đổi 2025), 03/11/2026 (phần còn lại)
 
 ### 29. Xuất nhập cảnh đừng xách đồ hộ người lạ, đừng nhận hộ bưu kiện không rõ nguồn gốc
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=大 口径=自由 -->
@@ -581,8 +581,9 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 > - Luật Trách nhiệm bồi thường của Nhà nước 2017 Điều 18: Nhà nước bồi thường cho người bị bắt, tạm giữ, tạm giam, chấp hành hình phạt tù mà sau đó có bản án, quyết định xác định **không có sự việc phạm tội** hoặc **hành vi không cấu thành tội phạm**, hoặc hết thời hạn điều tra mà không chứng minh được người đó phạm tội (khoản 2, 3, 4).
 > - Thiệt hại về tinh thần tính theo ngày: **5 ngày lương cơ sở cho 1 ngày** bị bắt, tạm giữ, tạm giam, chấp hành hình phạt tù (Điều 27 khoản 3 điểm b); ngoài ra còn bồi thường thiệt hại vật chất theo các điều khác của Luật.
 > - Có thể khởi kiện ra Toà án trong **3 năm** kể từ ngày nhận văn bản làm căn cứ yêu cầu bồi thường (Điều 52 khoản 1).
-> - ⚠️ Chưa kiểm chứng: mức lương cơ sở hiện hành; các trường hợp Nhà nước không bồi thường theo luật Việt Nam; luật này đã được sửa đổi sau năm 2017 hay chưa.
-> *Nguồn VN:* [Luật TNBTCNN 2017 Điều 18](https://hethongphapluat.com/luat-trach-nhiem-boi-thuong-cua-nha-nuoc-2017/dieu-18) · [Điều 27](https://hethongphapluat.com/luat-trach-nhiem-boi-thuong-cua-nha-nuoc-2017/dieu-27) · [Điều 52](https://hethongphapluat.com/luat-trach-nhiem-boi-thuong-cua-nha-nuoc-2017/dieu-52) · *Kiểm chứng ngày 03/11/2026*
+> - ⚠️ Chưa kiểm chứng: mức lương cơ sở hiện hành; các trường hợp Nhà nước không bồi thường theo luật Việt Nam.
+> - Luật sửa đổi số 15/2026/QH16 có hiệu lực từ **01/3/2027**: sửa Điều 52 về khởi kiện, và quy định một ngày lương cơ sở bằng lương cơ sở tháng chia 22. Hồ sơ đã được thụ lý trước ngày đó vẫn theo luật cũ.
+> *Nguồn VN:* [Luật TNBTCNN 2017 Điều 18](https://hethongphapluat.com/luat-trach-nhiem-boi-thuong-cua-nha-nuoc-2017/dieu-18) · [Điều 27](https://hethongphapluat.com/luat-trach-nhiem-boi-thuong-cua-nha-nuoc-2017/dieu-27) · [Điều 52](https://hethongphapluat.com/luat-trach-nhiem-boi-thuong-cua-nha-nuoc-2017/dieu-52) · [Luật 15/2026/QH16, Điều 1 khoản 8, 20 (Công báo)](https://congbao.chinhphu.vn/van-ban/luat-so-15-2026-qh16-470450.htm) · *Kiểm chứng ngày 24/12/2026* (Luật 15/2026), 03/11/2026 (phần còn lại)
 
 ### 36. Mình là người bị hại mà đi đòi bồi thường thì qua 12315 (số của Trung Quốc), kiện ra toà hoặc nhờ luật sư; đừng một mình đi gặp theo hẹn của bên kia, đừng gói "đưa tiền" và "tôi không tung ra" vào cùng một câu
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=大 口径=自由 -->

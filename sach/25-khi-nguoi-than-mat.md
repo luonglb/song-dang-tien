@@ -37,8 +37,9 @@ Phần tang lễ dựa trên Điều lệ Quản lý Tang lễ bản mới của
 > **🇻🇳 Ở Việt Nam**
 > - Giấy tờ tương ứng là **giấy báo tử**. Người mất trong cơ sở khám chữa bệnh thì cơ sở đó cấp (Luật Khám bệnh, chữa bệnh 2023 Điều 73 khoản 2 điểm a).
 > - Mang giấy báo tử (hoặc giấy tờ thay thế) đi **đăng ký khai tử** ở cơ quan đăng ký hộ tịch, được cấp trích lục khai tử (Luật Hộ tịch 2014 Điều 34). Hạn: trong **15 ngày** kể từ ngày mất; người đi khai là vợ, chồng, con, cha, mẹ hoặc người thân thích khác (Điều 33). Trích lục khai tử là giấy hay được hỏi khi làm bảo hiểm xã hội, thừa kế.
-> - ⚠️ Chưa kiểm chứng: ai cấp giấy báo tử khi người mất tại nhà, thời hạn cấp, và Luật Hộ tịch 2014 đã được sửa đổi những điểm nào từ khi bỏ cấp huyện (7/2025).
-> *Nguồn VN:* [Luật Khám bệnh, chữa bệnh 2023 Điều 73](https://hethongphapluat.com/luat-kham-benh-chua-benh-2023/dieu-73) · [Luật Hộ tịch 2014 Điều 33](https://hethongphapluat.com/luat-ho-tich-2014/dieu-33) · [Điều 34](https://hethongphapluat.com/luat-ho-tich-2014/dieu-34) · *Kiểm chứng ngày 03/11/2026*
+> - ⚠️ Chưa kiểm chứng: ai cấp giấy báo tử khi người mất tại nhà, thời hạn cấp.
+> - Từ **01/3/2027**, Luật Hộ tịch mới (số 03/2026/QH16) thay Luật Hộ tịch 2014: xã, phường **chủ động khai tử** khi nhận được dữ liệu từ bệnh viện; trường hợp không làm được theo cách đó thì người thân vẫn đi khai trong **15 ngày** (Điều 20 khoản 2, 3).
+> *Nguồn VN:* [Luật Khám bệnh, chữa bệnh 2023 Điều 73](https://hethongphapluat.com/luat-kham-benh-chua-benh-2023/dieu-73) · [Luật Hộ tịch 2014 Điều 33](https://hethongphapluat.com/luat-ho-tich-2014/dieu-33) · [Điều 34](https://hethongphapluat.com/luat-ho-tich-2014/dieu-34) · [Luật Hộ tịch 03/2026/QH16, Điều 20 (Công báo)](https://congbao.chinhphu.vn/van-ban/luat-so-03-2026-qh16-469530.htm) · *Kiểm chứng ngày 24/12/2026* (Luật 03/2026), 03/11/2026 (phần còn lại)
 
 ### 3. Đưa đón, lưu giữ, hoả táng thi thể chỉ nhà tang lễ được làm; nhà xác bệnh viện không tổ chức tang lễ, lưu giữ thường không quá 3 ngày
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=中 口径=金钱 -->
@@ -82,10 +83,10 @@ Phần tang lễ dựa trên Điều lệ Quản lý Tang lễ bản mới của
 - **Ghi chú:** Hộ khẩu cứ treo đó thì làm sang tên thừa kế, nhận chế độ, rút bảo hiểm đều kẹt, vì những cửa này đều xem tình trạng hộ khẩu. Nếu lương hưu vẫn tiếp tục được chuyển vào, đó là nhận khống, sớm muộn cũng phải trả lại. Lúc ra đồn công an thì hỏi luôn: chế độ bảo hiểm xã hội, bảo hiểm y tế dừng thế nào, trợ cấp mai táng xin ra sao. Mấy khoản tiền đó xem mục 9 (số dư quỹ dự phòng nhà ở, chế độ bảo hiểm xã hội).
 
 > **🇻🇳 Ở Việt Nam**
-> - Trước hết là **đăng ký khai tử** trong **15 ngày** kể từ ngày mất; người đi khai là vợ, chồng, con, cha, mẹ hoặc người thân thích khác (Luật Hộ tịch 2014 Điều 33).
+> - Trước hết là **đăng ký khai tử** trong **15 ngày** kể từ ngày mất; người đi khai là vợ, chồng, con, cha, mẹ hoặc người thân thích khác (Luật Hộ tịch 2014 Điều 33; từ 01/3/2027 theo Luật Hộ tịch 03/2026/QH16, xem mục 2).
 > - Người chết thuộc diện bị **xoá đăng ký thường trú**; cơ quan đã đăng ký thường trú có thẩm quyền xoá và ghi lý do, thời điểm xoá vào Cơ sở dữ liệu về cư trú (Luật Cư trú 2020 Điều 24 khoản 1 điểm a, khoản 2).
 > - ⚠️ Chưa kiểm chứng: sau khi khai tử, thân nhân có phải tự nộp hồ sơ xoá thường trú hay hệ thống tự cập nhật, và thời hạn làm (hồ sơ, thủ tục do Chính phủ quy định chi tiết).
-> *Nguồn VN:* [Luật Hộ tịch 2014 Điều 33](https://hethongphapluat.com/luat-ho-tich-2014/dieu-33) · [Luật Cư trú 2020 Điều 24](https://hethongphapluat.com/luat-cu-tru-2020/dieu-24) · *Kiểm chứng ngày 03/11/2026*
+> *Nguồn VN:* [Luật Hộ tịch 2014 Điều 33](https://hethongphapluat.com/luat-ho-tich-2014/dieu-33) · [Luật Cư trú 2020 Điều 24](https://hethongphapluat.com/luat-cu-tru-2020/dieu-24) · [Luật Hộ tịch 03/2026/QH16, Điều 20 (Công báo)](https://congbao.chinhphu.vn/van-ban/luat-so-03-2026-qh16-469530.htm) · *Kiểm chứng ngày 24/12/2026* (Luật 03/2026), 03/11/2026 (phần còn lại)
 
 ### 6. Dịch vụ tang lễ chia hạng mục cơ bản và hạng mục không cơ bản; hạng mục cơ bản có danh mục, giá thu theo luật định
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=中 口径=金钱 -->

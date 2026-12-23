@@ -18,8 +18,8 @@ Nửa đầu chương nói ở nơi vui chơi giải trí, khoản tiền nào d
 > **🇻🇳 Ở Việt Nam**
 > - Thấy cháy gọi **114** (cứu hoả, cứu nạn cứu hộ), không phải 119.
 > - Nghị định 54/2019/NĐ-CP về kinh doanh karaoke, vũ trường ghi: "Không được đặt chốt cửa bên trong phòng hát hoặc đặt thiết bị báo động (trừ các thiết bị báo cháy nổ)" (Điều 4 khoản 4); phòng vũ trường cũng vậy (Điều 5 khoản 4). Cơ sở phải bảo đảm điều kiện phòng, chống cháy nổ (Điều 4 khoản 2, Điều 5 khoản 2).
-> - ⚠️ Chưa kiểm chứng: Nghị định 54/2019/NĐ-CP đã được sửa đổi bởi Nghị định 148/2024/NĐ-CP; chưa đọc được văn bản sửa đổi để xác nhận Điều 4 khoản 4 và Điều 5 khoản 4 (chốt cửa) còn nguyên hiệu lực.
-> *Nguồn VN:* [Nghị định 54/2019/NĐ-CP, Điều 4, 5 (LuatVietnam)](https://luatvietnam.vn/van-hoa/nghi-dinh-54-2019-nd-cp-ve-kinh-doanh-dich-vu-karaoke-174772-d1.html) · *Kiểm chứng ngày 03/11/2026*
+> - Quy định cấm chốt cửa **vẫn còn hiệu lực**: Nghị định 148/2024/NĐ-CP và Nghị định 116/2026/NĐ-CP có sửa nghị định trên nhưng không đụng tới hai khoản này.
+> *Nguồn VN:* [Nghị định 54/2019/NĐ-CP, Điều 4, 5 (LuatVietnam)](https://luatvietnam.vn/van-hoa/nghi-dinh-54-2019-nd-cp-ve-kinh-doanh-dich-vu-karaoke-174772-d1.html) · [Nghị định 148/2024/NĐ-CP, Điều 1 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-148-2024-nd-cp-43199.htm) · [Nghị định 116/2026/NĐ-CP, Điều 28–30 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2026-nd-cp-469315.htm) · *Kiểm chứng ngày 24/12/2026*
 
 ### 2. Đòi bảng giá trước khi gọi món: nơi vui chơi giải trí bắt buộc niêm yết giá, đừng chấp nhận kiểu "chơi trước, tính tiền sau"
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=中 口径=金钱 -->

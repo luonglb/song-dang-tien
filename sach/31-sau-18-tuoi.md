@@ -40,8 +40,9 @@ Chọn đường nào là việc của bạn. Chương này chỉ đưa hai th�
 > - Mốc khác Trung Quốc: công dân nam **đủ 17 tuổi** trong năm phải đăng ký nghĩa vụ quân sự lần đầu (Luật Nghĩa vụ quân sự 2015, Điều 16). Sau khi Luật 98/2025/QH15 sửa Điều 16 khoản 3, đăng ký lần đầu được làm **trực tuyến hoặc trực tiếp** tại cơ quan đăng ký nghĩa vụ quân sự. Công dân nữ có ngành, nghề chuyên môn phù hợp yêu cầu của quân đội đăng ký khi đủ 18 tuổi (Điều 7, Điều 12).
 > - Thời hạn tại ngũ thời bình của hạ sĩ quan, binh sĩ là **24 tháng**; Bộ trưởng Bộ Quốc phòng được kéo dài thêm không quá 6 tháng trong một số trường hợp (Điều 21).
 > - Thực hiện nghĩa vụ tham gia Công an nhân dân cũng được coi là thực hiện nghĩa vụ quân sự tại ngũ (Điều 4 khoản 3).
-> - ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành khi không đăng ký nghĩa vụ quân sự lần đầu (Nghị định 120/2013/NĐ-CP, sửa đổi bởi Nghị định 37/2022/NĐ-CP, theo báo chí đã được thay bằng Nghị định 218/2025/NĐ-CP); chưa đọc được văn bản gốc. Mốc thời gian gọi đăng ký và cơ quan đăng ký sau sửa đổi 2025 chưa đối chiếu bản hợp nhất.
-> *Nguồn VN:* [Luật Nghĩa vụ quân sự 2015 Điều 16](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-16) · [Điều 16 khoản 3 sửa bởi Luật 98/2025/QH15 (Cổng TTĐT Chính phủ)](https://xaydungchinhsach.chinhphu.vn/quy-dinh-dang-ky-nghia-vu-quan-su-lan-dau-khi-thay-doi-noi-cu-tru-tam-vang-119250717081358326.htm) · [Điều 21](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-21) · [Điều 4](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-4) · [Điều 7](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-7) · [Điều 12](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-12) · *Kiểm chứng ngày 03/11/2026*
+> - Không đăng ký lần đầu khi đủ 17 tuổi bị **phạt cảnh cáo**; tái phạm thì phạt **8–10 triệu đồng**, và vẫn buộc phải đăng ký (Nghị định 218/2025/NĐ-CP, hiệu lực 05/8/2025, Điều 8).
+> - ⚠️ Chưa kiểm chứng: mốc thời gian gọi đăng ký và cơ quan đăng ký sau sửa đổi 2025.
+> *Nguồn VN:* [Luật Nghĩa vụ quân sự 2015 Điều 16](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-16) · [Điều 16 khoản 3 sửa bởi Luật 98/2025/QH15 (Cổng TTĐT Chính phủ)](https://xaydungchinhsach.chinhphu.vn/quy-dinh-dang-ky-nghia-vu-quan-su-lan-dau-khi-thay-doi-noi-cu-tru-tam-vang-119250717081358326.htm) · [Điều 21](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-21) · [Điều 4](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-4) · [Điều 7](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-7) · [Điều 12](https://hethongphapluat.com/luat-nghia-vu-quan-su-2015/dieu-12) · [Nghị định 218/2025/NĐ-CP, Điều 8 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-218-2025-nd-cp-45769.htm) · *Kiểm chứng ngày 24/12/2026* (mức phạt), 03/11/2026 (phần còn lại)
 
 ### 3. Đã ứng tuyển rồi lại từ chối nhập ngũ: hai năm không được xuất cảnh, không được học lên hay học lại, còn không vào được công chức và doanh nghiệp nhà nước
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=大 口径=自由 -->
@@ -56,8 +57,8 @@ Chọn đường nào là việc của bạn. Chương này chỉ đưa hai th�
 > **🇻🇳 Ở Việt Nam**
 > - Ở Việt Nam, người không chấp hành đúng quy định về đăng ký nghĩa vụ quân sự, không chấp hành lệnh gọi nhập ngũ, lệnh gọi tập trung huấn luyện, đã bị xử phạt hành chính về hành vi này, hoặc đã bị kết án về tội này chưa được xoá án tích, mà còn vi phạm, thì phạm **tội trốn tránh nghĩa vụ quân sự**: phạt cải tạo không giam giữ đến 2 năm hoặc tù từ 3 tháng đến 2 năm; tự gây thương tích cho mình để trốn, phạm tội trong thời chiến hoặc lôi kéo người khác thì tù từ 1 đến 5 năm (Bộ luật Hình sự 2015, Điều 332).
 > - Khác Trung Quốc: Việt Nam xử bằng phạt hành chính và, khi đủ điều kiện ở Điều 332, bằng hình sự; không có chuỗi "hai năm cấm xuất cảnh, cấm học lên" ghi trong Luật Nghĩa vụ quân sự như Trung Quốc.
-> - ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành khi không chấp hành lệnh gọi nhập ngũ. Báo chí nêu mức 50 đến 75 triệu đồng theo Nghị định 37/2022/NĐ-CP, và cho biết nghị định này đã được thay bằng Nghị định 218/2025/NĐ-CP; chưa đọc được văn bản gốc.
-> *Nguồn VN:* [Bộ luật Hình sự 2015 Điều 332](https://hethongphapluat.com/bo-luat-hinh-su-2015/dieu-332) · *Kiểm chứng ngày 03/11/2026*
+> - Phạt hành chính: có lệnh nhập ngũ mà tới sai giờ, sai chỗ không có lý do chính đáng: **30–40 triệu đồng**; gian dối để trốn sau khi đã đủ điều kiện sức khoẻ: 40–50 triệu; **không chấp hành** quyết định gọi nhập ngũ: **50–75 triệu đồng** (Nghị định 218/2025/NĐ-CP, hiệu lực 05/8/2025, Điều 10 khoản 1–3).
+> *Nguồn VN:* [Bộ luật Hình sự 2015 Điều 332](https://hethongphapluat.com/bo-luat-hinh-su-2015/dieu-332) · [Nghị định 218/2025/NĐ-CP, Điều 10 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-218-2025-nd-cp-45769.htm) · *Kiểm chứng ngày 24/12/2026* (mức phạt), 03/11/2026 (phần còn lại)
 
 ### 4. Sinh viên đi lính, hai khoản chắc nhất: học phí được bù tối đa 20.000 nhân dân tệ mỗi năm, giữ tư cách sinh viên tới hai năm sau khi xuất ngũ, thi thạc sĩ có chỉ tiêu riêng
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=大 口径=金钱 -->
@@ -192,8 +193,8 @@ Chọn đường nào là việc của bạn. Chương này chỉ đưa hai th�
 > **🇻🇳 Ở Việt Nam**
 > - ⚠️ Chưa kiểm chứng: Việt Nam có cơ chế nền tảng đóng phí bảo đảm thương tật nghề nghiệp theo từng đơn như Trung Quốc hay không.
 > - Thứ gần nhất là **bảo hiểm tai nạn lao động theo hình thức tự nguyện** cho người lao động làm việc không theo hợp đồng lao động (Nghị định 143/2024/NĐ-CP ngày 01/11/2024).
-> - ⚠️ Chưa kiểm chứng: người tham gia tự đóng, ngân sách địa phương hỗ trợ một phần tiền đóng, hộ nghèo, hộ cận nghèo được hỗ trợ nhiều hơn; mức đóng và tỷ lệ hỗ trợ cụ thể (báo chí nêu đóng theo phần trăm lương tối thiểu vùng IV, hỗ trợ 30% hộ nghèo, 25% hộ cận nghèo, 10% người khác); chưa đọc toàn văn nghị định nên chưa dẫn được điều, khoản cụ thể.
-> *Nguồn VN:* [Triển khai Nghị định 143/2024/NĐ-CP về bảo hiểm tai nạn lao động tự nguyện (Cổng Hành chính công tỉnh Nghệ An)](https://hcc.nghean.gov.vn/tin-tong-hop/trien-khai-thuc-hien-nghi-dinh-so-143-2024-nd-cp-ve-bao-hiem-tai-nan-lao-dong-theo-hinh-thuc-tu-nguyen-doi-voi-nguoi-lao-dong-lam-viec-khong-theo-hop-dong-lao-dong-1688.html) · *Kiểm chứng ngày 03/11/2026*
+> - Người lao động tự đóng: **6%** lương tối thiểu vùng IV cho 6 tháng, hoặc **12%** cho 12 tháng. Nhà nước hỗ trợ 30% tiền đóng cho hộ nghèo, 25% cho hộ cận nghèo, 10% cho người khác (Nghị định 143/2024/NĐ-CP, Điều 11, 12). Nghị định 418/2026/NĐ-CP sửa một số thủ tục từ 05/01/2027, không đổi các mức này.
+> *Nguồn VN:* [Nghị định 143/2024/NĐ-CP, Điều 11, 12 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-143-2024-nd-cp-43119.htm) · [Nghị định 418/2026/NĐ-CP (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-418-2026-nd-cp-471981.htm) · *Kiểm chứng ngày 24/12/2026*
 
 ### 13. Hai con đường gần như chốt được biên chế ngay hôm điền nguyện vọng thi đại học: sinh viên sư phạm công phí và sinh viên y theo địa chỉ, cái giá là 6 năm thực hiện cam kết
 <!-- 成本标签: 钱=0 时间=多 毅力=是 收益=大 口径=金钱 -->
@@ -207,8 +208,9 @@ Chọn đường nào là việc của bạn. Chương này chỉ đưa hai th�
 
 > **🇻🇳 Ở Việt Nam**
 > - Việt Nam có chính sách hỗ trợ tiền đóng học phí và chi phí sinh hoạt cho sinh viên sư phạm (Nghị định 116/2020/NĐ-CP, đã được sửa đổi bởi Nghị định 60/2025/NĐ-CP). Sinh viên được hỗ trợ phải công tác trong ngành giáo dục; không công tác đủ thời gian thì phải bồi hoàn. Các trường hợp không phải bồi hoàn ghi ở Điều 6 khoản 2.
-> - ⚠️ Chưa kiểm chứng: mức hỗ trợ sinh hoạt phí, thời gian phải công tác (tài liệu thứ cấp nêu gấp 2 lần thời gian đào tạo) và cách tính bồi hoàn sau khi sửa đổi năm 2025; chưa đọc văn bản gốc. Việt Nam có chương trình đào tạo bác sĩ theo địa chỉ, cam kết về làm ở cơ sở y tế địa phương hay không, cũng chưa kiểm chứng.
-> *Nguồn VN:* [Các trường hợp miễn bồi hoàn theo Điều 6 Nghị định 116/2020/NĐ-CP (Hệ thống pháp luật)](https://hethongphapluat.com/phap-luat/node/28385) · *Kiểm chứng ngày 03/11/2026*
+> - Theo sửa đổi 2025: nhận thông báo bồi hoàn thì trong 30 ngày phải liên hệ làm thủ tục, trả xong trong **tối đa 4 năm**; trả chậm thì chịu lãi; suy giảm khả năng lao động từ 61% trở lên thì được xoá khoản bồi hoàn (Nghị định 60/2025/NĐ-CP).
+> - ⚠️ Chưa kiểm chứng: mức hỗ trợ sinh hoạt phí, thời gian phải công tác (tài liệu thứ cấp nêu gấp 2 lần thời gian đào tạo) và công thức tính tiền bồi hoàn. Việt Nam có chương trình đào tạo bác sĩ theo địa chỉ, cam kết về làm ở cơ sở y tế địa phương hay không, cũng chưa kiểm chứng.
+> *Nguồn VN:* [Các trường hợp miễn bồi hoàn theo Điều 6 Nghị định 116/2020/NĐ-CP (Hệ thống pháp luật)](https://hethongphapluat.com/phap-luat/node/28385) · [Nghị định 60/2025/NĐ-CP (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-60-2025-nd-cp-44557.htm) · *Kiểm chứng ngày 24/12/2026* (Nghị định 60), 03/11/2026 (phần còn lại)
 
 ### 14. Muốn ra nước ngoài làm việc, trước hết tra xem công ty có tư cách kinh doanh hợp tác lao động với nước ngoài không: công ty không được thu tiền đặt cọc của bạn
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=大 口径=自由 -->

@@ -78,10 +78,11 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 - **Ghi chú:** Trước hết vào ứng dụng của nhà mạng xem nửa năm gần đây bạn thực sự dùng bao nhiêu dữ liệu và phút gọi, rồi theo mức đó mà chọn gói. Tổng đài viên mà nói "hạ gói phải ra cửa hàng làm" hay "đang trong thời hạn hợp đồng không đổi được", bạn yêu cầu họ đưa căn cứ bằng văn bản. Họ không đưa được thì gọi 12300 (đường dây khiếu nại viễn thông Trung Quốc) để khiếu nại
 
 > **🇻🇳 Ở Việt Nam**
-> - Việt Nam cũng có chuyển mạng giữ nguyên số. Theo Thông tư 35/2017/TT-BTTTT, nhà mạng chỉ được từ chối chuyển mạng trong các trường hợp được liệt kê (ví dụ thông tin thuê bao không khớp giấy tờ tuỳ thân).
+> - Việt Nam cũng có chuyển mạng giữ nguyên số. Theo Thông tư 09/2025/TT-BKHCN (hiệu lực 10/8/2025, thay Thông tư 35/2017/TT-BTTTT), nhà mạng **chỉ được từ chối** trong vài trường hợp ghi sẵn: chưa đủ điều kiện, giấy tờ không khớp, hoặc cơ quan nhà nước yêu cầu. Từ chối thì phải nhắn tin nêu rõ lý do, bằng chứng và cách làm cho đủ điều kiện (Điều 7).
+> - Điều kiện chính (Điều 5): số đang gọi được hai chiều, thông tin thuê bao khớp giấy tờ; số thường chuyển lần đầu phải kích hoạt từ 90 ngày, chuyển các lần sau từ 60 ngày; thuê bao trả sau phải trả xong cước các kỳ trước, cước trong kỳ không quá 500.000 đồng và không dùng chuyển vùng quốc tế trong 60 ngày gần nhất; không vi phạm hợp đồng với nhà mạng.
 > - Bị từ chối không đúng quy định thì khiếu nại với nhà mạng, rồi tới Cục Viễn thông.
-> - ⚠️ Chưa kiểm chứng: Thông tư 35/2017/TT-BTTTT còn hiệu lực hay đã được thay bằng thông tư mới (Bộ TT&TT lấy ý kiến dự thảo thay thế từ tháng 11/2024); danh sách điều kiện chuyển mạng hiện hành; số tổng đài khiếu nại viễn thông tương đương 12300.
-> *Nguồn VN:* [Thuê bao di động nào không được chuyển mạng giữ số? (LuatVietnam)](https://luatvietnam.vn/tin-phap-luat/thue-bao-di-dong-nao-khong-duoc-chuyen-mang-giu-so-230-7730-article.html) · *Kiểm chứng ngày 03/11/2026*
+> - ⚠️ Chưa kiểm chứng: số tổng đài khiếu nại viễn thông tương đương 12300.
+> *Nguồn VN:* [Thông tư 09/2025/TT-BKHCN, Điều 5, 7, 15 (Công báo)](https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2025-tt-bkhcn-45215.htm) · *Kiểm chứng ngày 24/12/2026*
 
 ### 5. Không mua xổ số
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=中 口径=金钱 -->
@@ -366,10 +367,10 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 - **Ghi chú:** Hiệu ứng mỏ neo là kết luận rút ra từ phòng thí nghiệm, chưa ai tính tích trữ thực tế lỗ bao nhiêu tiền. Tích trữ còn mấy khoản chi phí bạn sẽ không ghi vào sổ: đồ hết hạn, chiếm chỗ, và kiểu "dù sao nhà còn nhiều, dùng phung phí chút". Chỉ tích trữ thứ thoả cả ba điều: hạn dùng dài, chắc chắn dùng hết, đơn giá thật sự thấp hơn giá trước đây.
 
 > **🇻🇳 Ở Việt Nam**
-> - Ở Việt Nam, khuyến mại giảm giá hàng hoá, dịch vụ thông thường không được giảm quá 50% giá bán ngay trước thời gian khuyến mại; một số chương trình khuyến mại tập trung do Nhà nước tổ chức được giảm cao hơn (Điều 7 Nghị định 81/2018/NĐ-CP).
+> - Ở Việt Nam, khuyến mại thông thường không được giảm quá **50%** giá ngay trước thời gian khuyến mại; chương trình khuyến mại tập trung (như các đợt lễ, Tết do Nhà nước quy định) được giảm tới 100% (Thông tư 39/2025/TT-BCT, Điều 4). Mức này trước đây nằm ở Điều 7 Nghị định 81/2018/NĐ-CP, đã bị bãi bỏ từ 26/6/2026 (Nghị định 239/2026/NĐ-CP, Điều 11).
 > - Lý lẽ "giá gạch ngang chưa chắc từng bán thật" vẫn áp dụng: tự ghi giá thường ngày của món hay mua, hoặc xem lịch sử giá trên sàn trước khi tin con số giảm.
-> - ⚠️ Chưa kiểm chứng: Việt Nam có quy định mốc tính giảm giá là "giá giao dịch thấp nhất trong bảy ngày trước khuyến mại" như Trung Quốc hay không; nguyên văn Điều 7 và các sửa đổi sau đó (Nghị định 128/2024/NĐ-CP) chưa đối chiếu văn bản gốc.
-> *Nguồn VN:* [Mức giảm giá tối đa với hàng hóa khuyến mại 2026 (LuatVietnam)](https://luatvietnam.vn/doanh-nghiep/muc-giam-gia-toi-da-voi-hang-hoa-khuyen-mai-561-97084-article.html) · *Kiểm chứng ngày 03/11/2026*
+> - Mốc so sánh ở Việt Nam là giá "ngay trước thời gian khuyến mại"; Thông tư 39/2025/TT-BCT không đặt mốc "giá thấp nhất trong bảy ngày trước" như Trung Quốc.
+> *Nguồn VN:* [Thông tư 39/2025/TT-BCT, Điều 3, 4 (Công báo)](https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2025-tt-bct-45278.htm) · [Nghị định 239/2026/NĐ-CP, Điều 11 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-239-2026-nd-cp-469871.htm) · *Kiểm chứng ngày 24/12/2026*
 
 ### 25. Bảo hiểm ưu tiên mua loại thuần bảo vệ, coi phần "hoàn phí", "chia lãi" là phần không được bảo đảm
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=大 口径=金钱 -->
@@ -399,8 +400,8 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 
 > **🇻🇳 Ở Việt Nam**
 > - Bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới có giới hạn: thiệt hại về sức khoẻ, tính mạng **150 triệu đồng/người/vụ**; thiệt hại tài sản **50 triệu đồng/vụ** (xe mô tô, xe gắn máy) và **100 triệu đồng/vụ** (ô tô, máy kéo, rơ moóc). Phần vượt chủ xe tự trả, nên ô tô vẫn đáng mua thêm bảo hiểm tự nguyện trách nhiệm dân sự.
-> - Không có giấy chứng nhận bảo hiểm bắt buộc còn hiệu lực bị phạt theo Nghị định 168/2024/NĐ-CP (Điều 18): ô tô 400.000–600.000 đồng, xe máy 200.000–300.000 đồng. ⚠️ Chưa kiểm chứng: mức phạt này có bị sửa bởi văn bản sau 2025 hay không.
-> *Nguồn VN:* [Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới](https://thuvienphapluat.vn/van-ban/Bao-hiem/Nghi-dinh-67-2023-ND-CP-bao-hiem-bat-buoc-trach-nhiem-dan-su-cua-chu-xe-co-gioi-578283.aspx) · [Mức phạt không có bảo hiểm xe (LuatVietnam)](https://luatvietnam.vn/giao-thong/khong-co-bao-hiem-xe-may-863-90872-article.html) · *Kiểm chứng ngày 03/11/2026*
+> - Không có giấy chứng nhận bảo hiểm bắt buộc còn hiệu lực bị phạt theo Nghị định 168/2024/NĐ-CP (Điều 18): ô tô 400.000–600.000 đồng, xe máy 200.000–300.000 đồng. Nghị định 238/2026/NĐ-CP (hiệu lực 15/8/2026) sửa nhiều điều của nghị định này nhưng không đổi hai mức trên.
+> *Nguồn VN:* [Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới](https://thuvienphapluat.vn/van-ban/Bao-hiem/Nghi-dinh-67-2023-ND-CP-bao-hiem-bat-buoc-trach-nhiem-dan-su-cua-chu-xe-co-gioi-578283.aspx) · [Mức phạt không có bảo hiểm xe (LuatVietnam)](https://luatvietnam.vn/giao-thong/khong-co-bao-hiem-xe-may-863-90872-article.html) · [Nghị định 168/2024/NĐ-CP, Điều 18 khoản 2, 4 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-168-2024-nd-cp-43733.htm) · [Nghị định 238/2026/NĐ-CP (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-238-2026-nd-cp-469913.htm) · *Kiểm chứng ngày 24/12/2026* (mức phạt), 03/11/2026 (phần còn lại)
 
 ### 27. Để dành trước một quỹ khẩn cấp bằng 3 đến 6 tháng chi tiêu, để ở chỗ rút ra được bất cứ lúc nào
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=大 口径=金钱 -->

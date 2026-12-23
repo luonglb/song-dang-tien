@@ -145,8 +145,9 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 > **🇻🇳 Ở Việt Nam**
 > - Cơ sở sản xuất, kinh doanh thực phẩm được cấp **Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm** khi đủ điều kiện và có đăng ký ngành nghề kinh doanh thực phẩm (Luật An toàn thực phẩm 2010, Điều 34).
 > - **Không thuộc diện cấp** giấy chứng nhận (vẫn phải tuân thủ điều kiện an toàn thực phẩm): sản xuất ban đầu nhỏ lẻ, sơ chế nhỏ lẻ, kinh doanh thực phẩm nhỏ lẻ, kinh doanh **thực phẩm bao gói sẵn**, kinh doanh thức ăn đường phố, sản xuất kinh doanh không có địa điểm cố định, nhà hàng trong khách sạn… (Nghị định 15/2018/NĐ-CP, Điều 12). Khác Trung Quốc: quán ăn nhỏ lẻ ở Việt Nam thường không cần giấy chứng nhận này.
-> - ⚠️ Chưa kiểm chứng: Nghị định 15/2018/NĐ-CP còn nguyên hiệu lực tới 11/2026 hay đã bị sửa, thay; quy định giết mổ tập trung, kiểm dịch thịt và mức phạt hiện hành ở Việt Nam.
-> *Nguồn VN:* [Luật ATTP 2010 Điều 34](https://hethongphapluat.com/luat-an-toan-thuc-pham-2010/dieu-34) · [NĐ 15/2018/NĐ-CP Điều 12](https://hethongphapluat.com/nghi-dinh-15-2018-nd-cp-huong-dan-luat-an-toan-thuc-pham/dieu-12) · *Kiểm chứng ngày 03/11/2026*
+> - Nghị định 15/2018/NĐ-CP **vẫn đang áp dụng**: nghị định thay nó (số 46/2026/NĐ-CP) đã bị tạm ngưng tới khi có Luật An toàn thực phẩm sửa đổi (Nghị quyết 15/2026/NQ-CP, Điều 1, 2). Luật mới ra thì phải xem lại mục này.
+> - ⚠️ Chưa kiểm chứng: quy định giết mổ tập trung, kiểm dịch thịt và mức phạt hiện hành ở Việt Nam.
+> *Nguồn VN:* [Luật ATTP 2010 Điều 34](https://hethongphapluat.com/luat-an-toan-thuc-pham-2010/dieu-34) · [NĐ 15/2018/NĐ-CP Điều 12](https://hethongphapluat.com/nghi-dinh-15-2018-nd-cp-huong-dan-luat-an-toan-thuc-pham/dieu-12) · [Nghị quyết 15/2026/NQ-CP (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-15-2026-nq-cp-469344.htm) · *Kiểm chứng ngày 24/12/2026* (hiệu lực), 03/11/2026 (phần còn lại)
 
 ### 9. Bán thực phẩm bao gói sẵn thì kiểm tra nhãn trước: ngày sản xuất, hạn sử dụng, thành phần ghi đủ theo quy định
 <!-- 成本标签: 钱=少 时间=中 毅力=否 收益=中 口径=自由 -->
@@ -383,9 +384,9 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 
 > **🇻🇳 Ở Việt Nam**
 > - Doanh nghiệp **chỉ được giải thể** khi bảo đảm thanh toán hết các khoản nợ, nghĩa vụ tài sản khác và không đang có tranh chấp tại Toà án hoặc Trọng tài. Doanh nghiệp bị thu hồi giấy chứng nhận đăng ký thì người quản lý liên quan **cùng liên đới** chịu nợ (Luật Doanh nghiệp 2020, Điều 207). Thủ tục giải thể: thông qua quyết định, thanh lý tài sản, gửi quyết định tới cơ quan đăng ký kinh doanh, cơ quan thuế, người lao động trong 07 ngày làm việc (Điều 208).
-> - Doanh nghiệp **mất khả năng thanh toán** thì người đại diện theo pháp luật, chủ doanh nghiệp, chủ sở hữu… **có nghĩa vụ** nộp đơn yêu cầu mở thủ tục phá sản (Luật Phá sản 2014, Điều 5 khoản 3, 4).
-> - ⚠️ Chưa kiểm chứng: Luật Phá sản 2014 đã được thay bằng luật mới hay chưa (tính tới 11/2026); thủ tục chấm dứt hoạt động hộ kinh doanh theo Nghị định 168/2025/NĐ-CP; hậu quả của việc bỏ mặc doanh nghiệp không hoạt động (thu hồi giấy chứng nhận, cấm làm người quản lý).
-> *Nguồn VN:* [Luật DN 2020 Điều 207](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-207) · [Điều 208](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-208) · [Luật Phá sản 2014 Điều 5](https://hethongphapluat.com/luat-pha-san-2014/dieu-5) · *Kiểm chứng ngày 03/11/2026*
+> - Doanh nghiệp nợ quá hạn **6 tháng** chưa trả được thì coi là **mất khả năng thanh toán**. Khi đó người đại diện theo pháp luật, hội đồng quản trị, hội đồng thành viên, chủ doanh nghiệp tư nhân, chủ công ty TNHH một thành viên **có nghĩa vụ** nộp đơn yêu cầu phá sản, trừ khi đã nộp đơn xin phục hồi; không nộp mà gây thêm thiệt hại thì phải bồi thường (Luật Phục hồi, phá sản 2025, số 142/2025/QH15, hiệu lực 01/3/2026, Điều 5, Điều 38 khoản 2, 5).
+> - ⚠️ Chưa kiểm chứng: thủ tục chấm dứt hoạt động hộ kinh doanh theo Nghị định 168/2025/NĐ-CP; hậu quả của việc bỏ mặc doanh nghiệp không hoạt động (thu hồi giấy chứng nhận, cấm làm người quản lý).
+> *Nguồn VN:* [Luật DN 2020 Điều 207](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-207) · [Điều 208](https://hethongphapluat.com/luat-doanh-nghiep-2020/dieu-208) · [Luật Phục hồi, phá sản 142/2025/QH15, Điều 5, 38 (Công báo)](https://congbao.chinhphu.vn/van-ban/luat-so-142-2025-qh15-468702.htm) · *Kiểm chứng ngày 24/12/2026* (phần phá sản), 03/11/2026 (phần còn lại)
 
 ### 24. Trước khi bỏ tiền thuê người vận hành shop online, học khoá mở shop, làm kiểu "bán hàng không cần nhập hàng", hỏi rõ về sau có phải nộp thêm tiền không, doanh số từ đâu ra
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=大 口径=金钱 -->

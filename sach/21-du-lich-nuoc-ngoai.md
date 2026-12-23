@@ -125,9 +125,9 @@ Chương này tính tiền và tự do thân thể, có vài mục còn liên qu
 
 > **🇻🇳 Ở Việt Nam**
 > - Khác Trung Quốc: Việt Nam **có** tham gia Công ước về Giao thông Đường bộ năm 1968 (Công ước Viên), gia nhập ngày 20/8/2014.
-> - Người Việt Nam có giấy phép lái xe Việt Nam bằng vật liệu PET còn hạn có thể xin giấy phép lái xe quốc tế (IDP) trực tiếp ở Cục hoặc Phòng Cảnh sát giao thông, hoặc qua dịch vụ công trực tuyến; hẹn trả sau 05 ngày làm việc (Thông tư 12/2025/TT-BCA, khoản 1 Điều 28, theo bài của báo Luật sư Việt Nam).
-> - ⚠️ Chưa kiểm chứng: Thông tư 108/2026/TT-BCA (hiệu lực 01/7/2026, chỉ thấy báo chí đưa tin) đã thay Thông tư 12/2025/TT-BCA — chưa đọc được điều khoản cấp IDP trong văn bản mới. Danh sách nước công nhận IDP Việt Nam cũng phải tra theo từng nước đến.
-> *Nguồn VN:* [United Nations Treaty Collection – Convention on Road Traffic, Vienna 1968, status (Viet Nam: 20 Aug 2014)](https://treaties.un.org/pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en) · [Báo Luật sư Việt Nam – Trình tự cấp giấy phép lái xe quốc tế cho người Việt Nam](https://lsvn.vn/trinh-tu-cap-giay-phep-lai-xe-quoc-te-cho-nguoi-viet-nam-a156060.html) · *Kiểm chứng ngày 03/11/2026*
+> - Người có giấy phép lái xe Việt Nam còn hạn xin giấy phép lái xe quốc tế (IDP) trực tiếp ở Cục hoặc Phòng Cảnh sát giao thông, hoặc trên Cổng Dịch vụ công quốc gia; nộp trực tiếp thì mang bản chính giấy phép lái xe và hộ chiếu (Thông tư 108/2026/TT-BCA, hiệu lực 01/7/2026, thay Thông tư 12/2025/TT-BCA, Điều 29 khoản 1).
+> - IDP do Việt Nam cấp **không dùng để lái xe trong nước** (Điều 30 khoản 1). Nước nào nhận IDP của Việt Nam thì phải tra theo từng nước đến.
+> *Nguồn VN:* [United Nations Treaty Collection – Convention on Road Traffic, Vienna 1968, status (Viet Nam: 20 Aug 2014)](https://treaties.un.org/pages/ViewDetailsIII.aspx?src=TREATY&mtdsg_no=XI-B-19&chapter=11&Temp=mtdsg3&clang=_en) · [Thông tư 108/2026/TT-BCA, Điều 29, 30 (Công báo)](https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2026-tt-bca-470055.htm) · *Kiểm chứng ngày 24/12/2026* (IDP), 03/11/2026 (Công ước)
 
 ### 9. Nhờ trung gian làm visa, du học, di cư thì trước hết hỏi họ đã đăng ký với cơ quan quản lý xuất nhập cảnh chưa
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=中 口径=自由 -->
@@ -141,8 +141,9 @@ Chương này tính tiền và tự do thân thể, có vài mục còn liên qu
 
 > **🇻🇳 Ở Việt Nam**
 > - Ở Việt Nam, người nào vì vụ lợi mà tổ chức hoặc môi giới cho người khác xuất cảnh trái phép có thể bị phạt tù từ 01 đến 05 năm, trường hợp nặng tới 15 năm (Bộ luật Hình sự 2015, Điều 348).
-> - ⚠️ Chưa kiểm chứng: điều kiện đăng ký, cấp phép hoạt động của tổ chức tư vấn du học và dịch vụ làm visa ở Việt Nam (văn bản hiện hành về điều kiện kinh doanh dịch vụ tư vấn du học, nhiều khả năng là Nghị định 125/2024/NĐ-CP thay Nghị định 46/2017/NĐ-CP; Nghị định 86/2018/NĐ-CP là về hợp tác, đầu tư của nước ngoài trong giáo dục, không phải văn bản này). Hỏi Sở Giáo dục và Đào tạo nơi công ty đặt trụ sở xem công ty có trong danh sách được phép không.
-> *Nguồn VN:* [Bộ luật Hình sự 2015, Điều 348](https://hethongphapluat.com/bo-luat-hinh-su-2015/dieu-348) · *Kiểm chứng ngày 03/11/2026*
+> - Công ty tư vấn du học phải **ký hợp đồng** ghi rõ ngành học, tên trường, nước đến, thời hạn học, bằng cấp nhận được; phải niêm yết công khai thông tin, tư vấn trung thực về trường và chi phí, và không được giao lại cho công ty tư vấn khác làm thay (Nghị định 86/2021/NĐ-CP, Điều 15, sửa bởi Nghị định 322/2026/NĐ-CP, hiệu lực 05/10/2026).
+> - ⚠️ Chưa kiểm chứng: công ty tư vấn du học hiện còn phải có giấy chứng nhận do Sở Giáo dục và Đào tạo cấp hay không. Nghị định 125/2024/NĐ-CP (Điều 116, 117) có yêu cầu này, nhưng Nghị định 322/2026/NĐ-CP không nhắc tới nữa. Hỏi Sở Giáo dục và Đào tạo nơi công ty đặt trụ sở. Điều kiện của dịch vụ làm visa cũng chưa kiểm chứng.
+> *Nguồn VN:* [Bộ luật Hình sự 2015, Điều 348](https://hethongphapluat.com/bo-luat-hinh-su-2015/dieu-348) · [Nghị định 322/2026/NĐ-CP, Điều 9 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-322-2026-nd-cp-470312.htm) · [Nghị định 125/2024/NĐ-CP, Điều 115–117 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2024-nd-cp-42873.htm) · *Kiểm chứng ngày 24/12/2026* (tư vấn du học), 03/11/2026 (phần còn lại)
 
 ### 10. Đừng viết thư mời cho người lạ, cũng đừng để người khác mượn danh nghĩa bạn làm thủ tục xuất nhập cảnh
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=中 口径=自由 -->
@@ -156,7 +157,7 @@ Chương này tính tiền và tự do thân thể, có vài mục còn liên qu
 
 > **🇻🇳 Ở Việt Nam**
 > - Công dân Việt Nam thường trú trong nước chỉ được mời, bảo lãnh người nước ngoài là người thân trong phạm vi luật cho phép (ông, bà, cha, mẹ của vợ hoặc chồng; vợ, chồng, con, anh, chị, em ruột) vào Việt Nam thăm. Người mời, bảo lãnh phải thực hiện trách nhiệm bảo lãnh và phối hợp với cơ quan chức năng giải quyết những vấn đề phát sinh liên quan đến người nước ngoài mình đã mời (Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam 2014, Điều 45).
-> - ⚠️ Chưa kiểm chứng: Điều 45 có thể đã được sửa bởi các luật sửa đổi năm 2019, 2023 (trang đã đọc chỉ hiện bản năm 2014); mức phạt khi mời, bảo lãnh hoặc khai báo sai cho người nước ngoài (Nghị định 144/2021/NĐ-CP).
+> - ⚠️ Chưa kiểm chứng: Điều 45 có thể đã được sửa bởi các luật sửa đổi năm 2019, 2023 (trang đã đọc chỉ hiện bản năm 2014); mức phạt khi mời, bảo lãnh hoặc khai báo sai cho người nước ngoài (Nghị định 282/2025/NĐ-CP, đã thay Nghị định 144/2021/NĐ-CP).
 > *Nguồn VN:* [Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam 2014, Điều 45](https://hethongphapluat.com/luat-nhap-canh-xuat-canh-qua-canh-cu-tru-cua-nguoi-nuoc-ngoai-tai-viet-nam-2014/dieu-45) · *Kiểm chứng ngày 03/11/2026*
 
 ### 11. Trước khi xuất cảnh, gửi lịch trình, chỗ ở và người đi cùng cho một người nhà, hẹn bao lâu liên lạc một lần
