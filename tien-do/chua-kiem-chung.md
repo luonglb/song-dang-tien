@@ -4,7 +4,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 
 📌 Những chỗ này CHƯA được đối chiếu đủ với văn bản gốc của Việt Nam. Danh sách chỉ để người đọc và người dùng biết, không có nghĩa là nội dung sai hay đúng, và không đánh dấu mục nào là đã kiểm chứng.
 
-**Tổng: 390 mục có ghi "Chưa kiểm chứng", 416 dòng, 420 lần xuất hiện, trên 767 mục của 34 chương.**
+**Tổng: 389 mục có ghi "Chưa kiểm chứng", 414 dòng, 418 lần xuất hiện, trên 767 mục của 34 chương.**
 
 | Chương | Số mục của chương | Mục có ghi | Dòng | Lần xuất hiện |
 |---|---:|---:|---:|---:|
@@ -19,7 +19,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 | 9. Lằn ranh pháp luật người thường dễ vướng | 29 | 24 | 25 | 25 |
 | 10. Yêu và cưới có đáng không | 23 | 9 | 9 | 9 |
 | 11. Lằn ranh dân lập trình và kỹ thuật dễ vướng | 21 | 15 | 15 | 15 |
-| 12. Khởi nghiệp và làm ăn: đừng đem cả vốn liếng gia đình ra cược | 28 | 23 | 25 | 25 |
+| 12. Khởi nghiệp và làm ăn: đừng đem cả vốn liếng gia đình ra cược | 28 | 22 | 23 | 23 |
 | 13. Tình huống khẩn cấp: làm gì trước | 48 | 16 | 16 | 16 |
 | 14. Tài khoản và an toàn thông tin | 12 | 7 | 9 | 11 |
 | 15. Thuê nhà và mua nhà | 18 | 10 | 10 | 10 |
@@ -42,7 +42,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 | 32. Du học: giữ tình trạng cư trú, làm thêm, bảo hiểm và công nhận bằng khi về nước | 12 | 12 | 17 | 17 |
 | 33. Sống thế nào sau khi khuyết tật | 21 | 13 | 13 | 13 |
 | 34. Thuốc trong nhà: đừng uống ra chuyện | 13 | 9 | 9 | 9 |
-| **Tổng** | **767** | **390** | **416** | **420** |
+| **Tổng** | **767** | **389** | **414** | **418** |
 
 ## 1. Đừng chết sớm
 
@@ -120,7 +120,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **5.33**: ⚠️ Chưa kiểm chứng: thuế tiêu thụ đặc biệt của Việt Nam có đánh vào đồng hồ, trang sức hay không (Luật Thuế tiêu thụ đặc biệt và bản sửa đổi mới nhất). Ý chính của mục vẫn giữ: tiền chênh giữa giá mua và giá thu lại là tiền đã tiêu.
 - **5.34**: ⚠️ Chưa kiểm chứng: văn bản Việt Nam quy định điều kiện hoạt động thử nghiệm, giám định (đăng ký với cơ quan nào, tra danh sách ở đâu) và tiêu chuẩn quốc gia về tên gọi đá quý.
 - **5.35**: ⚠️ Chưa kiểm chứng: Việt Nam có văn bản riêng về kinh doanh hộp mù (công khai xác suất, cấm hộp rỗng, giới hạn tuổi người mua) hay không; chưa tìm được văn bản tương ứng. Cách tự bảo vệ vẫn giữ: chốt ngân sách trước, quay màn hình quy tắc và quá trình mở hộp.
-- **5.36**: ⚠️ Chưa kiểm chứng: danh sách chính xác những nội dung hàng bán rời phải thể hiện theo Điều 19 Nghị định 43/2017/NĐ-CP, và giới hạn phosphat trong thuỷ sản đông lạnh theo quy chuẩn Việt Nam.
+- **5.36**: ⚠️ Chưa kiểm chứng: giới hạn phosphat trong thuỷ sản đông lạnh theo quy chuẩn Việt Nam; luật chuyên ngành an toàn thực phẩm có đòi người bán hàng rời công khai thêm thông tin gì không.
 - **5.38**: Quy định ngoại hối, đầu tư ra nước ngoài của cá nhân ở Việt Nam khác hẳn Trung Quốc. ⚠️ Chưa kiểm chứng: cá nhân Việt Nam được mua cổ phiếu, quỹ nước ngoài qua kênh hợp pháp nào và điều kiện ra sao (Pháp lệnh Ngoại hối và văn bản hướng dẫn). Lời khuyên chung vẫn giữ: chọn quỹ chỉ số rộng, đừng dồn vào một thị trường.
 - **5.40**: Luật Kinh doanh bảo hiểm 2022 (08/2022/QH15, hiệu lực 01/01/2023) có quy định riêng về hợp đồng bảo hiểm cho trường hợp chết của người khác (Điều 39). ⚠️ Chưa kiểm chứng: lời văn chính xác của Điều 39 về điều kiện người được bảo hiểm đồng ý và việc mua bảo hiểm tử vong cho người chưa thành niên; chưa mở được văn bản gốc.
 - **5.41**: ⚠️ Chưa kiểm chứng: lời văn nguyên bản Điều 35 (chưa mở được văn bản gốc, mới đối chiếu qua bài tổng hợp của Tạp chí Luật sư Việt Nam và Thời báo Tài chính).
@@ -268,12 +268,10 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **12.6**: ⚠️ Chưa kiểm chứng: mức lệ phí đăng ký doanh nghiệp, hộ kinh doanh hiện hành (miễn hay thu bao nhiêu khi nộp qua mạng) sau các thông tư phí, lệ phí năm 2025.
 - **12.7**: ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành ở Việt Nam cho việc kinh doanh không đăng ký, hoặc kinh doanh ngành có điều kiện khi chưa đủ điều kiện; và Bộ luật Hình sự 2015 có tội tương ứng "kinh doanh trái phép" hay không.
 - **12.8**: ⚠️ Chưa kiểm chứng: Nghị định 15/2018/NĐ-CP còn nguyên hiệu lực tới 11/2026 hay đã bị sửa, thay; quy định giết mổ tập trung, kiểm dịch thịt và mức phạt hiện hành ở Việt Nam.
-- **12.9**: ⚠️ Chưa kiểm chứng: danh sách nội dung bắt buộc trên nhãn thực phẩm theo Nghị định 43/2017/NĐ-CP (sửa bằng Nghị định 111/2021/NĐ-CP) và mức phạt hiện hành; trang tra cứu không hiện được toàn văn điều khoản.
+- **12.9**: ⚠️ Chưa kiểm chứng: mức phạt hiện hành khi ghi nhãn thiếu hoặc sai.
 - **12.10**: ⚠️ Chưa kiểm chứng: điều khoản Luật Quảng cáo (sửa đổi năm 2025) về quảng cáo qua người có ảnh hưởng, livestream, và mức phạt hiện hành khi quảng cáo thực phẩm có nội dung chữa bệnh.
 - **12.11**: ⚠️ Chưa kiểm chứng: mức hình phạt của Điều 317 và Điều 193 sau Luật sửa đổi Bộ luật Hình sự năm 2025 (trang tra cứu có thể chưa cập nhật).
-- **12.12**: ⚠️ Chưa kiểm chứng: Luật Quản lý thuế 2019 đã được thay bằng Luật Quản lý thuế số 108/2025/QH15 từ 01/7/2026 (trừ quy định chuyển tiếp). Các hạn nộp và tiền chậm nộp ở trên lấy từ luật cũ, cần đối chiếu luật mới trước khi dùng.
-- **12.12**: ⚠️ Chưa kiểm chứng: quy định hiện hành về "không phát sinh nghĩa vụ thuế thì có phải nộp tờ khai không", mức phạt chậm nộp hồ sơ khai thuế, và cách khai của hộ kinh doanh sau khi bỏ thuế khoán từ 01/01/2026 (báo chí đưa tin).
-- **12.13**: ⚠️ Chưa kiểm chứng: ngưỡng doanh thu năm mà hộ, cá nhân kinh doanh không phải nộp thuế giá trị gia tăng hiện hành. Luật Thuế GTGT 2024 đặt mức 200 triệu đồng; báo chí đưa tin Luật 149/2025/QH15 nâng lên 500 triệu đồng từ 01/01/2026, sau đó có thể đã đổi tiếp bằng văn bản năm 2026. Chưa đọc được văn bản gốc hiện hành.
+- **12.12**: ⚠️ Chưa kiểm chứng: mức phạt cụ thể khi nộp chậm hồ sơ khai thuế (Điều 13 Nghị định 125/2020/NĐ-CP, đã sửa nhiều lần, gần nhất bằng Nghị định 291/2026/NĐ-CP).
 - **12.14**: ⚠️ Chưa kiểm chứng: số tổng đài hỗ trợ người nộp thuế và kênh nộp thuế chính thức hiện hành của Cục Thuế (sau khi Tổng cục Thuế đổi thành Cục Thuế năm 2025), để ghi thay cho 12366.
 - **12.15**: - Ghi chú: "Tiền đặt trước" trong Bộ luật Dân sự Trung Quốc không có quy tắc như tiền đặt cọc, thường chỉ coi là tiền trả trước. Đây là cách nói phổ biến trong thực tiễn, chương này chưa kiểm chứng bản án. Mua nhà mới nộp tiền cọc giữ chỗ, sau đó không ký được hợp đồng chính thức, có quy tắc đặc biệt riêng, xem chương 15 mục 11 (tiền cọc giữ chỗ). Cho nợ gối đầu là đem tiền của mình cho bên kia mượn không lãi, bên kia sập thì thành nợ xấu. Trước khi cho nợ, lên Hệ thống công khai thông tin tín dụng doanh nghiệp quốc gia (Trung Quốc) tra hồ sơ của bên kia, xem họ có từng bị kiện không.
 - **12.16**: ⚠️ Chưa kiểm chứng: Việt Nam có chế tài kiểu "trả lương gấp đôi" khi chậm ký hợp đồng như Trung Quốc hay không; mức phạt hành chính hiện hành cho việc không ký hợp đồng bằng văn bản, chậm đóng, trốn đóng bảo hiểm xã hội.
