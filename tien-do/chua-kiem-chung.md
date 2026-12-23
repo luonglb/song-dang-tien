@@ -4,7 +4,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 
 📌 Những chỗ này CHƯA được đối chiếu đủ với văn bản gốc của Việt Nam. Danh sách chỉ để người đọc và người dùng biết, không có nghĩa là nội dung sai hay đúng, và không đánh dấu mục nào là đã kiểm chứng.
 
-**Tổng: 389 mục có ghi "Chưa kiểm chứng", 414 dòng, 418 lần xuất hiện, trên 767 mục của 34 chương.**
+**Tổng: 387 mục có ghi "Chưa kiểm chứng", 412 dòng, 416 lần xuất hiện, trên 767 mục của 34 chương.**
 
 | Chương | Số mục của chương | Mục có ghi | Dòng | Lần xuất hiện |
 |---|---:|---:|---:|---:|
@@ -12,14 +12,14 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 | 2. Đừng chết mòn | 47 | 10 | 10 | 10 |
 | 3. Đừng phí sức | 27 | 4 | 4 | 4 |
 | 4. Đừng phí thời gian | 18 | 1 | 1 | 1 |
-| 5. Đừng phí tiền | 51 | 43 | 43 | 43 |
+| 5. Đừng phí tiền | 51 | 42 | 42 | 42 |
 | 6. Danh sách nên tránh | 35 | 4 | 4 | 4 |
 | 7. Sống thế nào khi không có tiền | 23 | 14 | 16 | 16 |
 | 8. Đừng tự sa bẫy: pháp luật và an toàn tài sản | 46 | 35 | 39 | 40 |
 | 9. Lằn ranh pháp luật người thường dễ vướng | 29 | 24 | 25 | 25 |
 | 10. Yêu và cưới có đáng không | 23 | 9 | 9 | 9 |
 | 11. Lằn ranh dân lập trình và kỹ thuật dễ vướng | 21 | 15 | 15 | 15 |
-| 12. Khởi nghiệp và làm ăn: đừng đem cả vốn liếng gia đình ra cược | 28 | 22 | 23 | 23 |
+| 12. Khởi nghiệp và làm ăn: đừng đem cả vốn liếng gia đình ra cược | 28 | 21 | 22 | 22 |
 | 13. Tình huống khẩn cấp: làm gì trước | 48 | 16 | 16 | 16 |
 | 14. Tài khoản và an toàn thông tin | 12 | 7 | 9 | 11 |
 | 15. Thuê nhà và mua nhà | 18 | 10 | 10 | 10 |
@@ -42,7 +42,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 | 32. Du học: giữ tình trạng cư trú, làm thêm, bảo hiểm và công nhận bằng khi về nước | 12 | 12 | 17 | 17 |
 | 33. Sống thế nào sau khi khuyết tật | 21 | 13 | 13 | 13 |
 | 34. Thuốc trong nhà: đừng uống ra chuyện | 13 | 9 | 9 | 9 |
-| **Tổng** | **767** | **389** | **414** | **418** |
+| **Tổng** | **767** | **387** | **412** | **416** |
 
 ## 1. Đừng chết sớm
 
@@ -92,7 +92,6 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 ## 5. Đừng phí tiền
 
 - **5.1**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định riêng buộc người bán phải nhắc trước khi tự động gia hạn và phải cho huỷ dễ dàng như Điều 18 quy định Trung Quốc hay không (cần đối chiếu Luật Bảo vệ quyền lợi người tiêu dùng 2023, số 19/2023/QH15, và văn bản hướng dẫn).
-- **5.2**: ⚠️ Chưa kiểm chứng: các trường hợp không phải quyết toán (ví dụ số thuế phải nộp thêm từ 50.000 đồng trở xuống) và mức giảm trừ gia cảnh hiện hành sau 01/7/2026; chưa mở được văn bản gốc.
 - **5.3**: ⚠️ Chưa kiểm chứng: chính sách vay ưu đãi mua, thuê mua nhà ở xã hội (Luật Nhà ở 2023, số 27/2023/QH15, và Ngân hàng Chính sách xã hội) có phải là thứ gần nhất để so sánh hay không; điều kiện vay cụ thể chưa đối chiếu văn bản gốc.
 - **5.4**: ⚠️ Chưa kiểm chứng: Thông tư 35/2017/TT-BTTTT còn hiệu lực hay đã được thay bằng thông tư mới (Bộ TT&TT lấy ý kiến dự thảo thay thế từ tháng 11/2024); danh sách điều kiện chuyển mạng hiện hành; số tổng đài khiếu nại viễn thông tương đương 12300.
 - **5.5**: ⚠️ Chưa kiểm chứng: tỷ lệ trả thưởng tối thiểu theo doanh thu của từng loại xổ số ở Việt Nam (Nghị định 30/2007/NĐ-CP về kinh doanh xổ số và các thông tư hướng dẫn của Bộ Tài chính); chưa tìm được điều khoản ghi con số cụ thể.
@@ -271,7 +270,6 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **12.9**: ⚠️ Chưa kiểm chứng: mức phạt hiện hành khi ghi nhãn thiếu hoặc sai.
 - **12.10**: ⚠️ Chưa kiểm chứng: điều khoản Luật Quảng cáo (sửa đổi năm 2025) về quảng cáo qua người có ảnh hưởng, livestream, và mức phạt hiện hành khi quảng cáo thực phẩm có nội dung chữa bệnh.
 - **12.11**: ⚠️ Chưa kiểm chứng: mức hình phạt của Điều 317 và Điều 193 sau Luật sửa đổi Bộ luật Hình sự năm 2025 (trang tra cứu có thể chưa cập nhật).
-- **12.12**: ⚠️ Chưa kiểm chứng: mức phạt cụ thể khi nộp chậm hồ sơ khai thuế (Điều 13 Nghị định 125/2020/NĐ-CP, đã sửa nhiều lần, gần nhất bằng Nghị định 291/2026/NĐ-CP).
 - **12.14**: ⚠️ Chưa kiểm chứng: số tổng đài hỗ trợ người nộp thuế và kênh nộp thuế chính thức hiện hành của Cục Thuế (sau khi Tổng cục Thuế đổi thành Cục Thuế năm 2025), để ghi thay cho 12366.
 - **12.15**: - Ghi chú: "Tiền đặt trước" trong Bộ luật Dân sự Trung Quốc không có quy tắc như tiền đặt cọc, thường chỉ coi là tiền trả trước. Đây là cách nói phổ biến trong thực tiễn, chương này chưa kiểm chứng bản án. Mua nhà mới nộp tiền cọc giữ chỗ, sau đó không ký được hợp đồng chính thức, có quy tắc đặc biệt riêng, xem chương 15 mục 11 (tiền cọc giữ chỗ). Cho nợ gối đầu là đem tiền của mình cho bên kia mượn không lãi, bên kia sập thì thành nợ xấu. Trước khi cho nợ, lên Hệ thống công khai thông tin tín dụng doanh nghiệp quốc gia (Trung Quốc) tra hồ sơ của bên kia, xem họ có từng bị kiện không.
 - **12.16**: ⚠️ Chưa kiểm chứng: Việt Nam có chế tài kiểu "trả lương gấp đôi" khi chậm ký hợp đồng như Trung Quốc hay không; mức phạt hành chính hiện hành cho việc không ký hợp đồng bằng văn bản, chậm đóng, trốn đóng bảo hiểm xã hội.
