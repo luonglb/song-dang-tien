@@ -143,7 +143,9 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 > **🇻🇳 Ở Việt Nam**
 > - Ba cách phòng trước dùng y nguyên: tắt thanh toán một chạm/không mật khẩu trên ví điện tử, đặt hạn mức giao dịch trong ứng dụng ngân hàng, gỡ thẻ đã lưu khỏi App Store, Google Play, TikTok.
 > - Người lớn tự tặng quà, nạp game thì ở Việt Nam cũng không có quy định riêng cho đòi lại. Tiền con chưa thành niên tiêu, xem mục 9.
-> - ⚠️ Chưa kiểm chứng: số liệu chính thức về tổng chi tiêu cho game, livestream ở Việt Nam; quy định giới hạn giờ chơi game cho trẻ em hiện hành (Nghị định 147/2024/NĐ-CP).
+> - Game có giấy phép ở Việt Nam phải giới hạn giờ chơi của người dưới 18 tuổi: không quá **60 phút** mỗi trò chơi và **180 phút** mỗi ngày (Nghị định 147/2024/NĐ-CP, Điều 39 khoản 1 điểm e).
+> - ⚠️ Chưa kiểm chứng: số liệu chính thức về tổng chi tiêu cho game, livestream ở Việt Nam.
+> *Nguồn VN:* [Nghị định 147/2024/NĐ-CP, Điều 39 khoản 1 điểm e (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-147-2024-nd-cp-43155.htm) · [Nghị định 116/2026/NĐ-CP, Điều 12, 30 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2026-nd-cp-469315.htm) · *Kiểm chứng ngày 24/12/2026*
 
 ### 9. Con dùng điện thoại nạp tiền, tặng quà: khoản chi lớn của trẻ từ 8 tuổi trở lên mà cha mẹ không thừa nhận thì có thể đòi lại
 <!-- 成本标签: 钱=0 时间=中 毅力=些 收益=中 口径=金钱 人群=孩子 -->
@@ -673,9 +675,10 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 
 > **🇻🇳 Ở Việt Nam**
 > - Tình hình ở Việt Nam khác Trung Quốc: Chính phủ ban hành Nghị quyết 05/2025/NQ-CP (09/9/2025) **thí điểm thị trường tài sản mã hoá** trong 5 năm, qua tổ chức cung cấp dịch vụ được Bộ Tài chính cấp phép; giao dịch, thanh toán tài sản mã hoá phải bằng đồng Việt Nam. Tài sản mã hoá vẫn không phải phương tiện thanh toán.
+> - Từ 01/9/2026, cung cấp dịch vụ hoặc **quảng cáo, tiếp thị** tài sản mã hoá khi chưa có giấy phép bị phạt 180–200 triệu đồng với tổ chức, cá nhân bằng một nửa (Nghị định 284/2026/NĐ-CP, Điều 4 khoản 2, Điều 7 khoản 4). Được rủ đi mời người khác vào sàn lạ thì đừng nhận.
 > - Ý chính của mục vẫn giữ: các nhóm "dẫn lệnh", "chắc lời" và sàn không được cấp phép là nơi mất tiền; bị lừa, bị trộm thì báo công an (**113**).
-> - ⚠️ Chưa kiểm chứng: nhà đầu tư cá nhân trong nước được tham gia thí điểm tới đâu, và hậu quả pháp lý khi giao dịch ngoài hệ thống được cấp phép (đã có Nghị định 284/2026/NĐ-CP về xử phạt nhưng chưa đọc văn bản gốc).
-> *Nguồn VN:* [Nghị quyết 05 về tài sản số: tổng hợp 6 nội dung đáng chú ý (LuatVietnam)](https://luatvietnam.vn/linh-vuc-khac/nghi-quyet-05-ve-tai-san-so-tong-hop-6-noi-dung-dang-chu-y-883-104054-article.html) · [Giao dịch, thanh toán tài sản mã hoá phải bằng đồng Việt Nam (Tạp chí Luật sư Việt Nam)](https://lsvn.vn/giao-dich-thanh-toan-tai-san-ma-hoa-phai-duoc-thuc-hien-bang-dong-viet-nam-a163286.html) · *Kiểm chứng ngày 03/11/2026*
+> - ⚠️ Chưa kiểm chứng: nhà đầu tư cá nhân trong nước được tham gia thí điểm tới đâu, và hậu quả pháp lý khi giao dịch ngoài hệ thống được cấp phép.
+> *Nguồn VN:* [Nghị quyết 05 về tài sản số: tổng hợp 6 nội dung đáng chú ý (LuatVietnam)](https://luatvietnam.vn/linh-vuc-khac/nghi-quyet-05-ve-tai-san-so-tong-hop-6-noi-dung-dang-chu-y-883-104054-article.html) · [Giao dịch, thanh toán tài sản mã hoá phải bằng đồng Việt Nam (Tạp chí Luật sư Việt Nam)](https://lsvn.vn/giao-dich-thanh-toan-tai-san-ma-hoa-phai-duoc-thuc-hien-bang-dong-viet-nam-a163286.html) · [Nghị định 284/2026/NĐ-CP, Điều 4, 7 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-284-2026-nd-cp-470114.htm) · *Kiểm chứng ngày 24/12/2026* (Nghị định 284), 03/11/2026 (phần còn lại)
 
 ### 46. Người không có đơn vị tự đóng bảo hiểm hưu trí của người lao động: đóng mức thấp nhất, đóng đủ số năm trước là lời nhất; đừng nghĩ cứ đóng là lời, mức thấp nhất cũng phải lĩnh khoảng 10 năm mới hoàn vốn
 <!-- 成本标签: 钱=多 时间=少 毅力=是 收益=大 口径=金钱 -->

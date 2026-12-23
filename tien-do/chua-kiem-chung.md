@@ -4,7 +4,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 
 📌 Những chỗ này CHƯA được đối chiếu đủ với văn bản gốc của Việt Nam. Danh sách chỉ để người đọc và người dùng biết, không có nghĩa là nội dung sai hay đúng, và không đánh dấu mục nào là đã kiểm chứng.
 
-**Tổng: 387 mục có ghi "Chưa kiểm chứng", 412 dòng, 416 lần xuất hiện, trên 767 mục của 34 chương.**
+**Tổng: 378 mục có ghi "Chưa kiểm chứng", 399 dòng, 404 lần xuất hiện, trên 767 mục của 34 chương.**
 
 | Chương | Số mục của chương | Mục có ghi | Dòng | Lần xuất hiện |
 |---|---:|---:|---:|---:|
@@ -12,11 +12,11 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 | 2. Đừng chết mòn | 47 | 10 | 10 | 10 |
 | 3. Đừng phí sức | 27 | 4 | 4 | 4 |
 | 4. Đừng phí thời gian | 18 | 1 | 1 | 1 |
-| 5. Đừng phí tiền | 51 | 42 | 42 | 42 |
+| 5. Đừng phí tiền | 51 | 40 | 40 | 40 |
 | 6. Danh sách nên tránh | 35 | 4 | 4 | 4 |
-| 7. Sống thế nào khi không có tiền | 23 | 14 | 16 | 16 |
+| 7. Sống thế nào khi không có tiền | 23 | 13 | 14 | 14 |
 | 8. Đừng tự sa bẫy: pháp luật và an toàn tài sản | 46 | 35 | 39 | 40 |
-| 9. Lằn ranh pháp luật người thường dễ vướng | 29 | 24 | 25 | 25 |
+| 9. Lằn ranh pháp luật người thường dễ vướng | 29 | 23 | 23 | 23 |
 | 10. Yêu và cưới có đáng không | 23 | 9 | 9 | 9 |
 | 11. Lằn ranh dân lập trình và kỹ thuật dễ vướng | 21 | 15 | 15 | 15 |
 | 12. Khởi nghiệp và làm ăn: đừng đem cả vốn liếng gia đình ra cược | 28 | 21 | 22 | 22 |
@@ -28,21 +28,21 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 | 18. Nuôi con có đáng không | 7 | 2 | 2 | 2 |
 | 19. Đi làm, nghỉ việc và tai nạn lao động | 24 | 15 | 15 | 15 |
 | 20. Chăm trẻ sơ sinh | 17 | 5 | 5 | 5 |
-| 21. Du lịch và an toàn ở nước ngoài | 13 | 8 | 8 | 8 |
-| 22. Thư giãn thế nào: nơi vui chơi giải trí và giảm căng thẳng | 12 | 4 | 4 | 4 |
-| 23. Học kỹ năng gì cho đáng | 25 | 13 | 16 | 16 |
+| 21. Du lịch và an toàn ở nước ngoài | 13 | 7 | 7 | 8 |
+| 22. Thư giãn thế nào: nơi vui chơi giải trí và giảm căng thẳng | 12 | 3 | 3 | 3 |
+| 23. Học kỹ năng gì cho đáng | 25 | 12 | 14 | 14 |
 | 24. Đi khám bệnh: đỡ tốn tiền, đỡ đi đường vòng | 15 | 8 | 8 | 8 |
 | 25. Khi người thân qua đời cần làm gì | 12 | 12 | 12 | 12 |
 | 26. Làm website hoặc nền tảng: giấy phép, đăng ký và máy chủ | 13 | 12 | 13 | 13 |
 | 27. Mang thai và sinh con: từ lúc biết có thai tới khi xuất viện, làm giấy tờ | 20 | 4 | 4 | 4 |
 | 28. Đừng vì ngoại hình mà hại thân | 10 | 5 | 5 | 5 |
 | 29. Sau một cú sốc lớn | 14 | 6 | 6 | 6 |
-| 30. Con đi học | 21 | 12 | 14 | 14 |
-| 31. Sau 18 tuổi có những con đường nào | 17 | 13 | 15 | 16 |
+| 30. Con đi học | 21 | 11 | 13 | 13 |
+| 31. Sau 18 tuổi có những con đường nào | 17 | 12 | 13 | 14 |
 | 32. Du học: giữ tình trạng cư trú, làm thêm, bảo hiểm và công nhận bằng khi về nước | 12 | 12 | 17 | 17 |
 | 33. Sống thế nào sau khi khuyết tật | 21 | 13 | 13 | 13 |
 | 34. Thuốc trong nhà: đừng uống ra chuyện | 13 | 9 | 9 | 9 |
-| **Tổng** | **767** | **387** | **412** | **416** |
+| **Tổng** | **767** | **378** | **399** | **404** |
 
 ## 1. Đừng chết sớm
 
@@ -93,11 +93,11 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 
 - **5.1**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định riêng buộc người bán phải nhắc trước khi tự động gia hạn và phải cho huỷ dễ dàng như Điều 18 quy định Trung Quốc hay không (cần đối chiếu Luật Bảo vệ quyền lợi người tiêu dùng 2023, số 19/2023/QH15, và văn bản hướng dẫn).
 - **5.3**: ⚠️ Chưa kiểm chứng: chính sách vay ưu đãi mua, thuê mua nhà ở xã hội (Luật Nhà ở 2023, số 27/2023/QH15, và Ngân hàng Chính sách xã hội) có phải là thứ gần nhất để so sánh hay không; điều kiện vay cụ thể chưa đối chiếu văn bản gốc.
-- **5.4**: ⚠️ Chưa kiểm chứng: Thông tư 35/2017/TT-BTTTT còn hiệu lực hay đã được thay bằng thông tư mới (Bộ TT&TT lấy ý kiến dự thảo thay thế từ tháng 11/2024); danh sách điều kiện chuyển mạng hiện hành; số tổng đài khiếu nại viễn thông tương đương 12300.
+- **5.4**: ⚠️ Chưa kiểm chứng: số tổng đài khiếu nại viễn thông tương đương 12300.
 - **5.5**: ⚠️ Chưa kiểm chứng: tỷ lệ trả thưởng tối thiểu theo doanh thu của từng loại xổ số ở Việt Nam (Nghị định 30/2007/NĐ-CP về kinh doanh xổ số và các thông tư hướng dẫn của Bộ Tài chính); chưa tìm được điều khoản ghi con số cụ thể.
 - **5.6**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định nào cấm tổ chức tài chính hứa bảo toàn vốn, bảo đảm lợi nhuận tương tự Trung Quốc; người góp vốn vào mô hình huy động trái phép có được đòi lại tiền hay không (Điều 174 lừa đảo chiếm đoạt tài sản, Điều 175 lạm dụng tín nhiệm chiếm đoạt tài sản, Điều 217a tội vi phạm quy định về kinh doanh theo phương thức đa cấp, Bộ luật Hình sự 2015 sửa đổi 2017) — chưa đối chiếu văn bản gốc.
 - **5.7**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định buộc tổ chức cho vay hiển thị lãi suất năm nổi bật hơn lãi ngày, lãi tháng như Trung Quốc hay không; trần lãi suất thẻ tín dụng hiện hành.
-- **5.8**: ⚠️ Chưa kiểm chứng: số liệu chính thức về tổng chi tiêu cho game, livestream ở Việt Nam; quy định giới hạn giờ chơi game cho trẻ em hiện hành (Nghị định 147/2024/NĐ-CP).
+- **5.8**: ⚠️ Chưa kiểm chứng: số liệu chính thức về tổng chi tiêu cho game, livestream ở Việt Nam.
 - **5.9**: ⚠️ Chưa kiểm chứng: nguyên văn khoản 2 Điều 21 và Điều 125 (chưa mở được văn bản gốc), quy định cho trẻ từ đủ 15 đến chưa đủ 18 tuổi, và thực tiễn đòi lại tiền nạp game, tặng quà livestream ở Việt Nam.
 - **5.10**: ⚠️ Chưa kiểm chứng: tội danh tương ứng ở Việt Nam với việc cho mượn, bán, cho thuê tài khoản ngân hàng, SIM điện thoại để kẻ gian dùng.
 - **5.11**: ⚠️ Chưa kiểm chứng: Việt Nam có thời hạn bảo hành tối thiểu bắt buộc cho máy giặt, tủ lạnh như quy định "ba bảo đảm" của Trung Quốc hay không (Luật Bảo vệ quyền lợi người tiêu dùng 2023, số 19/2023/QH15, có quy định về trách nhiệm bảo hành nhưng chưa đối chiếu điều khoản).
@@ -108,9 +108,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **5.20**: ⚠️ Chưa kiểm chứng: mức 3 triệu đồng/tháng và phạm vi các khoản được gộp mới thấy qua bài tổng hợp, chưa đối chiếu nguyên văn Luật số 109/2025/QH15 và nghị định hướng dẫn; điều kiện rút tiền của các sản phẩm hưu trí tự nguyện.
 - **5.22**: ⚠️ Chưa kiểm chứng: Luật Bảo vệ quyền lợi người tiêu dùng 2023 (số 19/2023/QH15, hiệu lực 01/7/2024) và văn bản hướng dẫn có điều khoản riêng về thu tiền trả trước, ngừng thu khi có rủi ro, hoàn số dư như Điều 22 Điều lệ Trung Quốc hay không; mức phạt tương ứng. Chưa mở được điều khoản cụ thể.
 - **5.23**: ⚠️ Chưa kiểm chứng: Việt Nam có quyền luật định "trả hàng không cần lý do trong bảy ngày" cho mọi hàng mua online như Trung Quốc hay không. Hiện chưa tìm được điều khoản tương đương; quyền đổi trả thường theo chính sách riêng của từng sàn (Shopee, Lazada, TikTok Shop…) và từng người bán, nên đọc chính sách đổi trả trước khi đặt. Cần đối chiếu Luật Bảo vệ quyền lợi người tiêu dùng 2023 (số 19/2023/QH15) phần giao dịch từ xa.
-- **5.24**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định mốc tính giảm giá là "giá giao dịch thấp nhất trong bảy ngày trước khuyến mại" như Trung Quốc hay không; nguyên văn Điều 7 và các sửa đổi sau đó (Nghị định 128/2024/NĐ-CP) chưa đối chiếu văn bản gốc.
 - **5.25**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định buộc in đậm cảnh báo "quyền lợi không được bảo đảm" và trần lãi suất minh hoạ như Trung Quốc hay không; nguyên văn Điều 35 (chưa mở văn bản gốc, mới đọc qua bài tổng hợp).
-- **5.26**: Không có giấy chứng nhận bảo hiểm bắt buộc còn hiệu lực bị phạt theo Nghị định 168/2024/NĐ-CP (Điều 18): ô tô 400.000–600.000 đồng, xe máy 200.000–300.000 đồng. ⚠️ Chưa kiểm chứng: mức phạt này có bị sửa bởi văn bản sau 2025 hay không.
 - **5.28**: ⚠️ Chưa kiểm chứng: quy định hiện hành của Ngân hàng Nhà nước về việc tổ chức tín dụng được thu phí trả nợ trước hạn và giới hạn (nếu có). Hãy đọc điều khoản phí trong hợp đồng vay của chính bạn.
 - **5.29**: ⚠️ Chưa kiểm chứng: điều khoản cụ thể trong Luật Bảo vệ quyền lợi người tiêu dùng 2023 và Luật Thương mại điện tử 2025 về trách nhiệm liên đới của sàn và cấm đánh giá ảo.
 - **5.30**: ⚠️ Chưa kiểm chứng: số điều, khoản chính xác của hai quy định trên và ngày hiệu lực của Luật Thương mại điện tử 2025. Chưa mở được văn bản gốc.
@@ -126,7 +124,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **5.42**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định về cỡ chữ, chữ cấm trên bìa hợp đồng bảo hiểm bán qua ngân hàng hay giới hạn sản phẩm cho người cao tuổi như Trung Quốc không.
 - **5.43**: ⚠️ Chưa kiểm chứng: đầu mối tiếp nhận khiếu nại về bảo hiểm của cơ quan quản lý Việt Nam (đơn vị giám sát bảo hiểm thuộc Bộ Tài chính) và số điện thoại chính thức.
 - **5.44**: ⚠️ Chưa kiểm chứng: độ dài thời hạn nộp hồ sơ yêu cầu ở Điều 30 Luật Kinh doanh bảo hiểm 2022, và quy định Việt Nam về việc tiền bảo hiểm thành di sản khi không có người thụ hưởng. Chưa mở được văn bản gốc. Lời khuyên thực tế vẫn giữ: ghi người thụ hưởng rõ ràng, cho người nhà biết có hợp đồng.
-- **5.45**: ⚠️ Chưa kiểm chứng: nhà đầu tư cá nhân trong nước được tham gia thí điểm tới đâu, và hậu quả pháp lý khi giao dịch ngoài hệ thống được cấp phép (đã có Nghị định 284/2026/NĐ-CP về xử phạt nhưng chưa đọc văn bản gốc).
+- **5.45**: ⚠️ Chưa kiểm chứng: nhà đầu tư cá nhân trong nước được tham gia thí điểm tới đâu, và hậu quả pháp lý khi giao dịch ngoài hệ thống được cấp phép.
 - **5.46**: ⚠️ Chưa kiểm chứng: tỷ lệ hưởng lương hưu chính xác theo số năm đóng và giới tính (Điều 99), mức Nhà nước hỗ trợ hiện hành. Các bài tổng hợp nêu số không thống nhất.
 - **5.47**: ⚠️ Chưa kiểm chứng: Việt Nam chưa tìm được quy định riêng kiểu "ba bảo đảm" cho ô tô (đổi, trả xe trong 7 ngày, 60 ngày đầu). Quyền của người mua xe mới chủ yếu dựa vào chế độ bảo hành của hãng, hợp đồng mua bán và Luật Bảo vệ quyền lợi người tiêu dùng 2023 (hiệu lực 01/7/2024); chưa đối chiếu điều khoản cụ thể về bảo hành, đổi hàng.
 - **5.48**: ⚠️ Chưa kiểm chứng: số điều Bộ luật Dân sự 2015 về giao dịch vô hiệu do lừa dối và thời hiệu yêu cầu tuyên vô hiệu; nơi tra lịch sử đăng kiểm, tai nạn của xe cũ ở Việt Nam. Lời khuyên thực tế vẫn giữ: thuê bên thứ ba kiểm xe, ghi cam kết "không tai nạn, không ngập nước" vào hợp đồng.
@@ -144,8 +142,6 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 ## 7. Sống thế nào khi không có tiền
 
 - **7.2**: ⚠️ Chưa kiểm chứng: số tổng đài, thủ tục khiếu nại với cơ quan thanh tra lao động sau sắp xếp năm 2025 và căn cứ hình sự khi không trả lương; không suy ngưỡng hình sự của Trung Quốc sang Việt Nam.
-- **7.7**: Việt Nam không trả tiền "bù cho đủ ngưỡng" như Trung Quốc. Cái tương ứng là được công nhận hộ nghèo, hộ cận nghèo theo chuẩn nghèo đa chiều, rồi hưởng các chính sách kèm theo. ⚠️ Chưa kiểm chứng: chuẩn nghèo áp dụng cho giai đoạn 2026–2030 (số văn bản và mức thu nhập).
-- **7.7**: Người thuộc hộ nghèo được nhà nước đóng bảo hiểm y tế (Luật BHYT, Điều 12 khoản 14 bản 2008) và được trợ giúp pháp lý miễn phí (Luật TGPL 2017, Điều 7 khoản 2). ⚠️ Chưa kiểm chứng: mức hưởng bảo hiểm y tế của hộ nghèo, hộ cận nghèo sau Luật BHYT sửa đổi 2024.
 - **7.8**: Nộp hồ sơ ở UBND xã, phường. Tỉnh có thể quy định mức cao hơn. ⚠️ Chưa kiểm chứng: thủ tục xác định mức độ khuyết tật và cấp giấy xác nhận khuyết tật hiện hành.
 - **7.9**: ⚠️ Chưa kiểm chứng: mức đóng bảo hiểm y tế hộ gia đình hiện hành (người thứ nhất bao nhiêu phần trăm của mức lương cơ sở hay mức tham chiếu, người thứ hai trở đi giảm bao nhiêu), tỷ lệ hỗ trợ cho hộ cận nghèo, và quy định ngân sách đóng, hỗ trợ ở Điều 12, 13 sau sửa đổi 2024 (số 51/2024/QH15).
 - **7.10**: ⚠️ Chưa kiểm chứng: quy định khám trái tuyến, khám ở tỉnh khác sau Luật BHYT sửa đổi 2024 (số 51/2024/QH15); chế độ ốm đau dài ngày theo Luật BHXH 2024; quỹ hỗ trợ khám chữa bệnh cho người nghèo ở địa phương.
@@ -154,7 +150,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **7.13**: ⚠️ Chưa kiểm chứng: mức hỗ trợ học phí tối đa mỗi tháng và hồ sơ, thủ tục theo nghị định hướng dẫn Luật Việc làm 2025.
 - **7.15**: ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành khi giữ giấy tờ, thu tiền cọc của người lao động; quy định về tội tổ chức kinh doanh đa cấp trái phép trong Bộ luật Hình sự.
 - **7.19**: Điều 107 (bản 2015): người dưới 18 tuổi bị kết án trong nhiều trường hợp được coi là không có án tích (ví dụ người từ đủ 14 đến dưới 16 tuổi). ⚠️ Chưa kiểm chứng: lời văn Điều 107 hiện hành sau Luật Tư pháp người chưa thành niên số 59/2024/QH15 (hiệu lực 01/01/2026).
-- **7.19**: ⚠️ Chưa kiểm chứng: thủ tục xin phiếu lý lịch tư pháp sau khi xoá án tích; chính sách hỗ trợ tái hoà nhập cộng đồng cho người chấp hành xong án phạt tù; thời gian lưu thông tin nợ xấu tại Trung tâm Thông tin tín dụng (CIC); Luật Phá sản mới (nếu đã thay luật 2014).
+- **7.19**: ⚠️ Chưa kiểm chứng: thủ tục xin phiếu lý lịch tư pháp sau khi xoá án tích; chính sách hỗ trợ tái hoà nhập cộng đồng cho người chấp hành xong án phạt tù; thời gian lưu thông tin nợ xấu tại Trung tâm Thông tin tín dụng (CIC).
 - **7.20**: ⚠️ Chưa kiểm chứng: quy định về tái tục và thời gian chờ của bảo hiểm sức khoẻ ở Việt Nam (thường nằm trong điều khoản sản phẩm và văn bản hướng dẫn); giá tham khảo các gói bảo hiểm sức khoẻ.
 - **7.21**: ⚠️ Chưa kiểm chứng: địa phương nào ở Việt Nam có điểm trú tạm ban đêm hoặc chương trình hỗ trợ người vô gia cư mùa lạnh (thường do hội, nhóm từ thiện làm, chưa có văn bản chung).
 - **7.22**: ⚠️ Chưa kiểm chứng: trách nhiệm trả lương của nhà thầu chính, chủ đầu tư khi cai thầu ở công trường bỏ trốn theo pháp luật Việt Nam.
@@ -189,11 +185,11 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **8.26**: ⚠️ Chưa kiểm chứng: giấy tờ và thủ tục xác nhận tình trạng hôn nhân hiện hành khi đăng ký kết hôn (sau khi Việt Nam bỏ sổ hộ khẩu giấy).
 - **8.27**: 12315 là số của Trung Quốc. ⚠️ Chưa kiểm chứng: số tổng đài tư vấn, hỗ trợ người tiêu dùng hiện hành của Bộ Công Thương và mức phạt hành chính khi không niêm yết giá, thu cao hơn giá niêm yết.
 - **8.28**: - Ghi chú: Nguyên văn Luật Công ty chỉ nói trách nhiệm thuộc về ai. Hậu quả hay gặp hơn của việc đứng tên là: khi công ty bị toà cưỡng chế thi hành án, người đại diện theo pháp luật cũng bị hạn chế tiêu dùng cao cấp, xử phạt về thuế và hành chính cũng có thể kéo cả bạn vào. Các hậu quả này nằm ở luật khác và quy định về thi hành án, chương này chưa kiểm chứng nguyên văn, nên xếp mức B. Đã lỡ đứng tên rồi thì Luật Công ty cho phép bạn từ chức, công ty phải chọn người đại diện theo pháp luật mới trong 30 ngày. Bị mượn tên để vay tiền, xem mục 45 (nhờ quét mặt giúp).
-- **8.28**: ⚠️ Chưa kiểm chứng: Luật Doanh nghiệp đã được sửa đổi năm 2025, chưa đối chiếu hai điều trên với bản mới; người đại diện theo pháp luật của doanh nghiệp nợ thuế có bị tạm hoãn xuất cảnh không; thủ tục rút tên khỏi vị trí người đại diện.
+- **8.28**: ⚠️ Chưa kiểm chứng: người đại diện theo pháp luật của doanh nghiệp nợ thuế có bị tạm hoãn xuất cảnh không; thủ tục rút tên khỏi vị trí người đại diện.
 - **8.30**: ⚠️ Chưa kiểm chứng: quy định hiện hành của Việt Nam về bắt buộc tiêm phòng dại cho chó, đăng ký nuôi chó, xích và rọ mõm nơi công cộng, cùng mức phạt hành chính.
 - **8.33**: ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành ở Việt Nam đối với hành vi tố giác sai sự thật chưa đến mức tội phạm.
 - **8.34**: ⚠️ Chưa kiểm chứng: thủ tục và thời hạn người dân gửi đơn đề nghị xem xét theo giám đốc thẩm, tái thẩm; các điều trên đã đối chiếu với lần sửa đổi Bộ luật Tố tụng hình sự năm 2025 hay chưa.
-- **8.35**: ⚠️ Chưa kiểm chứng: mức lương cơ sở hiện hành; các trường hợp Nhà nước không bồi thường theo luật Việt Nam; luật này đã được sửa đổi sau năm 2017 hay chưa.
+- **8.35**: ⚠️ Chưa kiểm chứng: mức lương cơ sở hiện hành; các trường hợp Nhà nước không bồi thường theo luật Việt Nam.
 - **8.36**: ⚠️ Chưa kiểm chứng: số tổng đài hỗ trợ người tiêu dùng hiện hành ở Việt Nam.
 - **8.37**: 12356 là đường dây hỗ trợ tâm lý của Trung Quốc. ⚠️ Chưa kiểm chứng: đường dây hỗ trợ tâm lý, phòng chống tự sát chính thức ở Việt Nam.
 - **8.39**: ⚠️ Chưa kiểm chứng: các điều trên đã đối chiếu với lần sửa đổi Bộ luật Tố tụng hình sự năm 2025 hay chưa (tên cơ quan, cấp giải quyết có thể đổi).
@@ -204,7 +200,6 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 
 ## 9. Lằn ranh pháp luật người thường dễ vướng
 
-- **9.1**: ⚠️ Chưa kiểm chứng: mức phạt riêng cho việc chia sẻ tin sai sự thật trên mạng xã hội. Trước đây là Điều 101 Nghị định 15/2020/NĐ-CP (sửa bởi Nghị định 14/2022/NĐ-CP); báo chí đưa tin Nghị định 174/2026/NĐ-CP (hiệu lực 01/7/2026) đã nâng mức phạt, chưa đọc được văn bản gốc.
 - **9.2**: ⚠️ Chưa kiểm chứng: Việt Nam có điều khoản xử phạt hành chính riêng cho việc xúc phạm anh hùng liệt sĩ trên mạng hay không, và mức phạt bao nhiêu (Nghị định 282/2025/NĐ-CP không có điều riêng; có thể thuộc nghị định về thông tin mạng).
 - **9.4**: ⚠️ Chưa kiểm chứng: mức phạt hành chính khi chia sẻ phim, ảnh khiêu dâm trên mạng mà chưa tới mức tội (thuộc nghị định về thông tin mạng hoặc văn hoá).
 - **9.6**: ⚠️ Chưa kiểm chứng: thời gian lưu thông tin nợ xấu trên hệ thống tín dụng CIC và quy định tạm hoãn xuất cảnh với người đang bị điều tra hoặc chưa thi hành án ở Việt Nam.
@@ -212,7 +207,6 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **9.8**: ⚠️ Chưa kiểm chứng: quy định Việt Nam về mua bán SIM rác, SIM không chính chủ và mức phạt hành chính tương ứng.
 - **9.9**: ⚠️ Chưa kiểm chứng: Bộ luật Hình sự Việt Nam không có tội danh riêng "ném vật từ trên cao" như Trung Quốc; chưa đối chiếu được trách nhiệm bồi thường dân sự trong trường hợp này.
 - **9.10**: ⚠️ Chưa kiểm chứng: súng hơi, súng bắn bi, súng bắn đạn nhựa mua trên mạng được Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ 2024 (42/2024/QH15) xếp vào loại nào, và Việt Nam có ngưỡng kỹ thuật kiểu 1,8 J/cm² hay không.
-- **9.11**: Bay khi chưa có phép bay: bản gốc Nghị định 282/2025 nêu ở hai chỗ với hai mức khác nhau, điểm đ khoản 2 Điều 8 (2–3 triệu đồng) và điểm a khoản 10 Điều 8 (20–30 triệu đồng, kèm tịch thu drone theo khoản 13 điểm a). ⚠️ Chưa kiểm chứng áp dụng mức nào: Nghị định 347/2026/NĐ-CP, Điều 34 (hiệu lực 15/9/2026) đã sửa điểm đ khoản 2 Điều 8, chưa đối chiếu được nội dung sửa và hướng dẫn áp dụng. Cứ tính rủi ro theo mức cao.
 - **9.11**: ⚠️ Chưa kiểm chứng: drone dưới 0,25 kg ở Việt Nam có được miễn xin phép bay hay không, và thủ tục xin phép bay hiện hành.
 - **9.12**: ⚠️ Chưa kiểm chứng: mức xử phạt hành chính cho hành vi quay lén, lắp camera trong phòng người khác ở Việt Nam, và nguyên văn Điều 38 Bộ luật Dân sự 2015 (quyền về đời sống riêng tư).
 - **9.14**: ⚠️ Chưa kiểm chứng: lan rừng, thông đỏ ở Việt Nam thuộc nhóm nào trong danh mục thực vật rừng nguy cấp, quý, hiếm hiện hành; mức phạt hành chính khi ăn, mua bán thịt thú rừng chưa tới mức tội.
@@ -232,7 +226,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 
 ## 10. Yêu và cưới có đáng không
 
-- **10.2**: ⚠️ Chưa kiểm chứng: Việt Nam xử phạt hành chính hành vi nhắn tin quấy rối, đeo bám, theo dõi người khác theo điều khoản nào và mức bao nhiêu. Nghị định 144/2021/NĐ-CP (an ninh, trật tự) có báo chí đưa tin đã được thay bằng Nghị định 282/2025/NĐ-CP từ 15/12/2025; quấy rối qua mạng, điện thoại có thể thuộc nghị định về viễn thông, an ninh mạng. Chưa đọc được văn bản gốc.
+- **10.2**: ⚠️ Chưa kiểm chứng: mức phạt riêng cho việc đeo bám, theo dõi ngoài đời.
 - **10.11**: ⚠️ Chưa kiểm chứng: Việt Nam có hướng dẫn riêng của Toà án nhân dân tối cao về nhà do bố mẹ một bên bỏ tiền mua giống Giải thích (2) của Trung Quốc hay không.
 - **10.12**: Vợ chồng liên đới chịu trách nhiệm với các nghĩa vụ ở Điều 37 (Điều 27). Khoản vay lớn một bên tự ký, không thuộc các trường hợp trên, thì về nguyên tắc là nghĩa vụ riêng của người vay. ⚠️ Chưa kiểm chứng: Việt Nam phân chia nghĩa vụ chứng minh giữa chủ nợ và vợ/chồng người vay thế nào.
 - **10.13**: ⚠️ Chưa kiểm chứng: danh sách giấy tờ phải xuất trình hiện nay (căn cước, giấy xác nhận tình trạng hôn nhân khi nào còn phải nộp) sau các thay đổi về dữ liệu dân cư và chính quyền hai cấp năm 2025.
@@ -266,7 +260,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **12.5**: ⚠️ Chưa kiểm chứng: chi tiết hiện hành của Nghị định 35/2006/NĐ-CP (đã sửa bằng Nghị định 08/2018/NĐ-CP) về điều kiện bên nhượng quyền, thời hạn cung cấp bản giới thiệu nhượng quyền trước khi ký (báo chí và tư vấn luật nêu là 15 ngày làm việc), và việc nhượng quyền trong nước còn phải đăng ký hay chỉ thông báo. Chưa đọc được văn bản gốc hợp nhất.
 - **12.6**: ⚠️ Chưa kiểm chứng: mức lệ phí đăng ký doanh nghiệp, hộ kinh doanh hiện hành (miễn hay thu bao nhiêu khi nộp qua mạng) sau các thông tư phí, lệ phí năm 2025.
 - **12.7**: ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành ở Việt Nam cho việc kinh doanh không đăng ký, hoặc kinh doanh ngành có điều kiện khi chưa đủ điều kiện; và Bộ luật Hình sự 2015 có tội tương ứng "kinh doanh trái phép" hay không.
-- **12.8**: ⚠️ Chưa kiểm chứng: Nghị định 15/2018/NĐ-CP còn nguyên hiệu lực tới 11/2026 hay đã bị sửa, thay; quy định giết mổ tập trung, kiểm dịch thịt và mức phạt hiện hành ở Việt Nam.
+- **12.8**: ⚠️ Chưa kiểm chứng: quy định giết mổ tập trung, kiểm dịch thịt và mức phạt hiện hành ở Việt Nam.
 - **12.9**: ⚠️ Chưa kiểm chứng: mức phạt hiện hành khi ghi nhãn thiếu hoặc sai.
 - **12.10**: ⚠️ Chưa kiểm chứng: điều khoản Luật Quảng cáo (sửa đổi năm 2025) về quảng cáo qua người có ảnh hưởng, livestream, và mức phạt hiện hành khi quảng cáo thực phẩm có nội dung chữa bệnh.
 - **12.11**: ⚠️ Chưa kiểm chứng: mức hình phạt của Điều 317 và Điều 193 sau Luật sửa đổi Bộ luật Hình sự năm 2025 (trang tra cứu có thể chưa cập nhật).
@@ -279,7 +273,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **12.21**: ⚠️ Chưa kiểm chứng: các ngưỡng trên sau Luật sửa đổi Bộ luật Hình sự năm 2025 và Luật Sở hữu trí tuệ sửa đổi năm 2025.
 - **12.22**: ⚠️ Chưa kiểm chứng: Việt Nam có điều khoản miễn trách nhiệm dân sự riêng cho người tự nguyện cứu giúp khẩn cấp như Điều 184 Bộ luật Dân sự Trung Quốc hay không; nhiệm vụ của điều dưỡng khi phát hiện y lệnh sai theo Luật Khám bệnh, chữa bệnh 2023 và văn bản hướng dẫn.
 - **12.23**: - Ghi chú: Điều lệ tạm thời về công khai thông tin doanh nghiệp (Trung Quốc) được sửa năm 2024 bằng Lệnh Quốc vụ viện số 777, thi hành từ ngày 01/5, sau đó không sửa nữa. Điều 17 bản cũ "kinh doanh bất thường đủ 3 năm thì đưa vào danh sách doanh nghiệp vi phạm nghiêm trọng" đã bị xoá. Danh sách vi phạm nghiêm trọng, mất tín nhiệm hiện nay áp dụng cho doanh nghiệp làm giả báo cáo năm, tình tiết nghiêm trọng. Trên mạng nhiều nơi vẫn nói theo bản cũ, đừng chép theo. Báo cáo năm nộp khi nào, quên nộp thì bổ sung thế nào, xem mục 25 chương này (từ ngày 01/01 tới ngày 30/6 hằng năm lên mạng nộp báo cáo năm của năm trước). Chế độ phá sản cá nhân (tính cả hộ kinh doanh cá thể) hiện chỉ đang thí điểm ở một vài địa phương, chương này chưa kiểm chứng nguyên văn nên không viết.
-- **12.23**: ⚠️ Chưa kiểm chứng: Luật Phá sản 2014 đã được thay bằng luật mới hay chưa (tính tới 11/2026); thủ tục chấm dứt hoạt động hộ kinh doanh theo Nghị định 168/2025/NĐ-CP; hậu quả của việc bỏ mặc doanh nghiệp không hoạt động (thu hồi giấy chứng nhận, cấm làm người quản lý).
+- **12.23**: ⚠️ Chưa kiểm chứng: thủ tục chấm dứt hoạt động hộ kinh doanh theo Nghị định 168/2025/NĐ-CP; hậu quả của việc bỏ mặc doanh nghiệp không hoạt động (thu hồi giấy chứng nhận, cấm làm người quản lý).
 - **12.24**: ⚠️ Chưa kiểm chứng: quy định Việt Nam về đánh giá, đơn hàng ảo trên sàn thương mại điện tử và mức phạt (Luật Bảo vệ quyền lợi người tiêu dùng 2023, Luật Thương mại điện tử 2025 và nghị định hướng dẫn).
 - **12.25**: ⚠️ Chưa kiểm chứng: Việt Nam có chế độ "báo cáo năm nộp cơ quan đăng ký kinh doanh rồi công khai" như Trung Quốc hay không; nghĩa vụ nộp báo cáo tài chính năm, các loại báo cáo định kỳ khác của doanh nghiệp, hộ kinh doanh và chế tài khi không nộp.
 - **12.26**: ⚠️ Chưa kiểm chứng: Bộ luật Hình sự Việt Nam có tội riêng về "huy động vốn trái phép" như Điều 176 Bộ luật Hình sự Trung Quốc hay không (các vụ huy động vốn kiểu này ở Việt Nam thường bị xử theo tội lừa đảo hoặc lạm dụng tín nhiệm chiếm đoạt tài sản); quy định về chào bán chứng khoán ra công chúng.
@@ -378,14 +372,12 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **21.4**: ⚠️ Chưa kiểm chứng: thẻ bảo hiểm y tế Việt Nam có chi trả khi khám chữa bệnh ở nước ngoài hay không (đối chiếu Luật Bảo hiểm y tế 2008, sửa đổi 2024, và hướng dẫn của Bảo hiểm xã hội Việt Nam). Cứ tính như không được trả, và mua bảo hiểm du lịch quốc tế riêng.
 - **21.5**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định riêng cấm xuất cảnh người về nước sau khi tham gia lừa đảo ở nước ngoài như Trung Quốc hay không. Luật Xuất cảnh, nhập cảnh của công dân Việt Nam 2019, Điều 36 chỉ liệt kê các trường hợp tạm hoãn xuất cảnh chung (bị can, bị cáo, người phải thi hành án, người bị cưỡng chế…).
 - **21.6**: ⚠️ Chưa kiểm chứng: Việt Nam có hạn mức chung mỗi năm cho việc rút tiền mặt ở nước ngoài bằng thẻ như Trung Quốc hay không. Hỏi ngân hàng phát hành thẻ về hạn mức rút mỗi ngày và phí trước khi đi.
-- **21.8**: ⚠️ Chưa kiểm chứng: Thông tư 108/2026/TT-BCA (hiệu lực 01/7/2026, chỉ thấy báo chí đưa tin) đã thay Thông tư 12/2025/TT-BCA — chưa đọc được điều khoản cấp IDP trong văn bản mới. Danh sách nước công nhận IDP Việt Nam cũng phải tra theo từng nước đến.
-- **21.9**: ⚠️ Chưa kiểm chứng: điều kiện đăng ký, cấp phép hoạt động của tổ chức tư vấn du học và dịch vụ làm visa ở Việt Nam (văn bản hiện hành về điều kiện kinh doanh dịch vụ tư vấn du học, nhiều khả năng là Nghị định 125/2024/NĐ-CP thay Nghị định 46/2017/NĐ-CP; Nghị định 86/2018/NĐ-CP là về hợp tác, đầu tư của nước ngoài trong giáo dục, không phải văn bản này). Hỏi Sở Giáo dục và Đào tạo nơi công ty đặt trụ sở xem công ty có trong danh sách được phép không.
-- **21.10**: ⚠️ Chưa kiểm chứng: Điều 45 có thể đã được sửa bởi các luật sửa đổi năm 2019, 2023 (trang đã đọc chỉ hiện bản năm 2014); mức phạt khi mời, bảo lãnh hoặc khai báo sai cho người nước ngoài (Nghị định 144/2021/NĐ-CP).
+- **21.9**: ⚠️ Chưa kiểm chứng: công ty tư vấn du học hiện còn phải có giấy chứng nhận do Sở Giáo dục và Đào tạo cấp hay không. Nghị định 125/2024/NĐ-CP (Điều 116, 117) có yêu cầu này, nhưng Nghị định 322/2026/NĐ-CP không nhắc tới nữa. Hỏi Sở Giáo dục và Đào tạo nơi công ty đặt trụ sở. Điều kiện của dịch vụ làm visa cũng chưa kiểm chứng.
+- **21.10**: ⚠️ Chưa kiểm chứng: mức phạt khi mời, bảo lãnh hoặc khai báo sai cho người nước ngoài (Nghị định 282/2025/NĐ-CP, đã thay Nghị định 144/2021/NĐ-CP).
 - **21.13**: ⚠️ Chưa kiểm chứng: danh mục động vật, sản phẩm động vật, thực vật cấm mang hoặc phải kiểm dịch khi mang theo hành lý vào Việt Nam (Luật Thú y 2015, Luật Bảo vệ và kiểm dịch thực vật 2013 và văn bản hướng dẫn), và mức phạt khi không khai báo. Không chắc thì khai báo với hải quan cửa khẩu.
 
 ## 22. Thư giãn thế nào: nơi vui chơi giải trí và giảm căng thẳng
 
-- **22.1**: ⚠️ Chưa kiểm chứng: Nghị định 54/2019/NĐ-CP đã được sửa đổi bởi Nghị định 148/2024/NĐ-CP; chưa đọc được văn bản sửa đổi để xác nhận Điều 4 khoản 4 và Điều 5 khoản 4 (chốt cửa) còn nguyên hiệu lực.
 - **22.2**: ⚠️ Chưa kiểm chứng: điều khoản về niêm yết giá trong Luật Giá 2023 (số 16/2023/QH15) và mức phạt khi không niêm yết giá hoặc bán cao hơn giá niêm yết; chưa đọc được văn bản gốc. Nghị định 54/2019/NĐ-CP về karaoke, vũ trường không có điều riêng về niêm yết giá.
 - **22.4**: ⚠️ Chưa kiểm chứng: danh mục chất ma tuý của Việt Nam đã đưa cannabinoid tổng hợp và etomidate vào quản lý theo cả nhóm như Trung Quốc hay chưa.
 - **22.5**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định riêng cấm mở phòng thoát hiểm, trò nhập vai giải án trong nhà ở dân cư hoặc dưới tầng hầm hay không. Nghị định 54/2019/NĐ-CP chỉ áp dụng cho karaoke, vũ trường.
@@ -393,9 +385,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 ## 23. Học kỹ năng gì cho đáng
 
 - **23.3**: ⚠️ Chưa kiểm chứng: tỷ lệ người Việt Nam có trình độ cao đẳng, đại học trở lên và số năm đi học bình quân theo số liệu chính thức mới nhất; chưa mở được bảng số gốc.
-- **23.4**: ⚠️ Chưa kiểm chứng: Nghị quyết 217/2025/QH15 miễn học phí cho trẻ mầm non, học sinh phổ thông trường công lập và hỗ trợ học phí cho trường ngoài công lập từ năm học 2025–2026 (chỉ đọc được báo chí đưa tin, chưa mở được nguyên văn điều khoản); có áp dụng cho học sinh học chương trình phổ thông ở trường nghề hay không.
-- **23.4**: ⚠️ Chưa kiểm chứng: mức vay tối đa hiện hành của chương trình tín dụng học sinh, sinh viên qua Ngân hàng Chính sách xã hội (Quyết định 157/2007/QĐ-TTg và các văn bản sửa đổi). Hỏi phòng giao dịch Ngân hàng Chính sách xã hội ở xã, phường trước khi tính.
-- **23.5**: ⚠️ Chưa kiểm chứng: nội dung liên thông, miễn học lại và quy định chuyển tiếp trong Luật 124/2025/QH15 (bản PDF trên cổng Chính phủ là ảnh quét, chưa đọc được nguyên văn); quy định hiện hành về học song song chương trình phổ thông ở trường nghề để thi tốt nghiệp trung học phổ thông. Trước khi đăng ký, hỏi phòng đào tạo của trường môn nào được miễn và căn cứ văn bản nào.
+- **23.5**: ⚠️ Chưa kiểm chứng: hướng dẫn chi tiết của Bộ Giáo dục và Đào tạo về miễn học lại, và quy định chuyển tiếp cho người đang học chương trình phổ thông ở trường nghề.
 - **23.8**: ⚠️ Chưa kiểm chứng: Việt Nam có danh mục nghề phải có chứng chỉ kỹ năng nghề quốc gia và trang tra cứu chứng chỉ kỹ năng nghề chính thức hay không; quy định hiện hành về tổ chức được cấp chứng chỉ kỹ năng nghề quốc gia theo Luật Việc làm 2025 và văn bản hướng dẫn.
 - **23.8**: ⚠️ Chưa kiểm chứng: cổng tra cứu văn bằng, chứng chỉ chính thức của Bộ Giáo dục và Đào tạo. Trước khi đăng ký, hỏi thẳng nơi cấp: ai cấp, theo văn bản nào, tra ở đâu.
 - **23.9**: ⚠️ Chưa kiểm chứng: mức hỗ trợ học phí tối đa mỗi tháng theo nghị định hướng dẫn Luật Việc làm 2025; các chương trình hỗ trợ học nghề khác cho người không đóng bảo hiểm thất nghiệp.
@@ -423,7 +413,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 ## 25. Khi người thân qua đời cần làm gì
 
 - **25.1**: ⚠️ Chưa kiểm chứng: ai cấp giấy báo tử khi người mất tại nhà hoặc chết không rõ nguyên nhân, và quy định riêng về nghĩa vụ báo công an khi phát hiện người chết.
-- **25.2**: ⚠️ Chưa kiểm chứng: ai cấp giấy báo tử khi người mất tại nhà, thời hạn cấp, và Luật Hộ tịch 2014 đã được sửa đổi những điểm nào từ khi bỏ cấp huyện (7/2025).
+- **25.2**: ⚠️ Chưa kiểm chứng: ai cấp giấy báo tử khi người mất tại nhà, thời hạn cấp.
 - **25.3**: ⚠️ Chưa kiểm chứng: Việt Nam có quy định ai được đưa đón thi thể, thời gian quàn, nhà xác bệnh viện có được làm dịch vụ tang lễ không, và giấy tờ cần để hoả táng (nghị định về nghĩa trang, cơ sở hoả táng; quy định về việc tang của Bộ Văn hoá).
 - **25.4**: ⚠️ Chưa kiểm chứng: Việt Nam có thời hạn khám nghiệm tử thi 48 giờ / 7 ngày khi tranh chấp y tế, có thủ tục niêm phong bệnh án như Trung Quốc không; thân nhân của người đã mất có thuộc diện "người đại diện" được sao chụp bệnh án hay chỉ được bản tóm tắt.
 - **25.5**: ⚠️ Chưa kiểm chứng: sau khi khai tử, thân nhân có phải tự nộp hồ sơ xoá thường trú hay hệ thống tự cập nhật, và thời hạn làm (hồ sơ, thủ tục do Chính phủ quy định chi tiết).
@@ -484,9 +474,8 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **30.8**: ⚠️ Chưa kiểm chứng: Việt Nam có khuyến nghị chính thức về sàng lọc trầm cảm cho thiếu niên hay không.
 - **30.10**: Các mốc giờ ngủ, giờ vào học, cấm xếp hạng theo điểm thi nêu trên là quy định của Trung Quốc. ⚠️ Chưa kiểm chứng: Việt Nam có văn bản quy định giờ ngủ, giờ vào học sớm nhất, giới hạn bài tập về nhà, thời lượng hoạt động thể thao mỗi ngày cho học sinh hay không, và số điều khoản cụ thể.
 - **30.10**: Với trò chơi điện tử trên mạng, quy định Việt Nam giới hạn số phút chơi mỗi ngày của người dưới 18 tuổi, xem mục 14. ⚠️ Chưa kiểm chứng: Việt Nam có cấm cung cấp game cho trẻ theo khung giờ đêm như Trung Quốc hay không.
-- **30.11**: ⚠️ Chưa kiểm chứng: con phải nghỉ dài ngày vì bệnh (kể cả bệnh tâm thần) thì xử lý thế nào: số buổi nghỉ tối đa để còn được lên lớp, có được học lại lớp đó năm sau hay không, điều khoản cụ thể trong Thông tư 22/2021/TT-BGDĐT. Hỏi trực tiếp trường và phòng/sở giáo dục.
+- **30.11**: ⚠️ Chưa kiểm chứng: Việt Nam có cơ chế giữ chỗ, bảo lưu kết quả cho học sinh nghỉ dài vì bệnh (kể cả bệnh tâm thần) như chế độ nghỉ học giữ học tịch của Trung Quốc hay không; số buổi nghỉ tối đa để còn được lên lớp theo Thông tư 22/2021/TT-BGDĐT. Hỏi trực tiếp trường trước khi cho con nghỉ.
 - **30.13**: ⚠️ Chưa kiểm chứng: Việt Nam hiện có chương trình trám bít hố rãnh miễn phí cho học sinh (chương trình nha học đường) ở cấp toàn quốc hay không, áp dụng cho độ tuổi nào, và giá trám ở cơ sở công (ước tính tháng 11/2026).
-- **30.14**: ⚠️ Chưa kiểm chứng: số khoản, điểm chính xác trong Điều 39; dự thảo sửa đổi hạ mức xuống 60 phút/ngày cho người dưới 16 tuổi đã được ban hành hay chưa.
 - **30.15**: Không có số 12356. Trẻ em (dưới 16 tuổi) cần hỗ trợ: gọi 111 (Tổng đài điện thoại quốc gia bảo vệ trẻ em). Có nguy hiểm tính mạng trước mắt: gọi 115. ⚠️ Chưa kiểm chứng: đường dây hỗ trợ tâm lý, phòng chống tự sát cấp quốc gia của Việt Nam.
 - **30.18**: ⚠️ Chưa kiểm chứng: Việt Nam có điều luật riêng cấm "can thiệp nghiện mạng bằng cách gây hại thân thể, tinh thần" như Điều 68 luật Trung Quốc hay không.
 - **30.19**: ⚠️ Chưa kiểm chứng: Việt Nam có chế độ "báo cáo bắt buộc" riêng cho giáo viên, bác sĩ, khách sạn… và miễn trách nhiệm cho người báo như Trung Quốc hay không; số liệu chính thức về xâm hại tình dục trẻ em ở Việt Nam.
@@ -494,8 +483,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 
 ## 31. Sau 18 tuổi có những con đường nào
 
-- **31.2**: ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành khi không đăng ký nghĩa vụ quân sự lần đầu (Nghị định 120/2013/NĐ-CP, sửa đổi bởi Nghị định 37/2022/NĐ-CP, theo báo chí đã được thay bằng Nghị định 218/2025/NĐ-CP); chưa đọc được văn bản gốc. Mốc thời gian gọi đăng ký và cơ quan đăng ký sau sửa đổi 2025 chưa đối chiếu bản hợp nhất.
-- **31.3**: ⚠️ Chưa kiểm chứng: mức phạt hành chính hiện hành khi không chấp hành lệnh gọi nhập ngũ. Báo chí nêu mức 50 đến 75 triệu đồng theo Nghị định 37/2022/NĐ-CP, và cho biết nghị định này đã được thay bằng Nghị định 218/2025/NĐ-CP; chưa đọc được văn bản gốc.
+- **31.2**: ⚠️ Chưa kiểm chứng: mốc thời gian gọi đăng ký và cơ quan đăng ký sau sửa đổi 2025.
 - **31.4**: ⚠️ Chưa kiểm chứng: Việt Nam có khoản bù học phí theo năm như Trung Quốc, hay chỉ tiêu riêng/cộng điểm thi thạc sĩ cho người xuất ngũ hay không; chưa tìm được văn bản gốc.
 - **31.5**: ⚠️ Chưa kiểm chứng: Việt Nam có hạn trình diện kiểu "30 ngày, quá hạn coi như bỏ chế độ" như Trung Quốc hay không, và thời hạn đăng ký vào ngạch dự bị sau khi xuất ngũ; chưa đối chiếu văn bản gốc.
 - **31.6**: ⚠️ Chưa kiểm chứng: mức trợ cấp xuất ngũ, trợ cấp tạo việc làm hiện hành (Luật chỉ giao Chính phủ quy định) và Việt Nam có ưu đãi giảm thuế cho người xuất ngũ tự kinh doanh như Trung Quốc hay không.
@@ -504,8 +492,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **31.10**: ⚠️ Chưa kiểm chứng: Việt Nam có một trang tra cứu văn bằng đại học duy nhất, có giá trị pháp lý như trang Học tín của Trung Quốc hay không, và quy định cấm quảng cáo "học nhanh, bao đỗ" cho chương trình cấp bằng; chưa đọc văn bản gốc. Trước khi nộp tiền, hỏi thẳng trường cấp bằng (không phải trung tâm liên kết) và tra danh sách chương trình trên cổng của trường.
 - **31.11**: Theo bài giới thiệu Nghị định 159/2025/NĐ-CP, Điều 5 trên Cổng thông tin UBND tỉnh Hưng Yên: hỗ trợ 50% cho hộ nghèo/người sống tại xã đảo, đặc khu theo quy định; 40% hộ cận nghèo; 30% người dân tộc thiểu số; 20% nhóm khác. Tỷ lệ này tính trên 22% chuẩn hộ nghèo nông thôn, không phải toàn bộ mức đóng bạn chọn; thuộc nhiều nhóm lấy mức cao nhất, hỗ trợ tối đa 120 tháng, địa phương có thể hỗ trợ thêm. ⚠️ Chưa kiểm chứng: nguyên văn khoản tương ứng trong bản ký Điều 5 và cách tự tham gia BHYT cho người làm việc linh hoạt.
 - **31.12**: ⚠️ Chưa kiểm chứng: Việt Nam có cơ chế nền tảng đóng phí bảo đảm thương tật nghề nghiệp theo từng đơn như Trung Quốc hay không.
-- **31.12**: ⚠️ Chưa kiểm chứng: người tham gia tự đóng, ngân sách địa phương hỗ trợ một phần tiền đóng, hộ nghèo, hộ cận nghèo được hỗ trợ nhiều hơn; mức đóng và tỷ lệ hỗ trợ cụ thể (báo chí nêu đóng theo phần trăm lương tối thiểu vùng IV, hỗ trợ 30% hộ nghèo, 25% hộ cận nghèo, 10% người khác); chưa đọc toàn văn nghị định nên chưa dẫn được điều, khoản cụ thể.
-- **31.13**: ⚠️ Chưa kiểm chứng: mức hỗ trợ sinh hoạt phí, thời gian phải công tác (tài liệu thứ cấp nêu gấp 2 lần thời gian đào tạo) và cách tính bồi hoàn sau khi sửa đổi năm 2025; chưa đọc văn bản gốc. Việt Nam có chương trình đào tạo bác sĩ theo địa chỉ, cam kết về làm ở cơ sở y tế địa phương hay không, cũng chưa kiểm chứng.
+- **31.13**: ⚠️ Chưa kiểm chứng: mức hỗ trợ sinh hoạt phí, thời gian phải công tác (tài liệu thứ cấp nêu gấp 2 lần thời gian đào tạo) và công thức tính tiền bồi hoàn. Việt Nam có chương trình đào tạo bác sĩ theo địa chỉ, cam kết về làm ở cơ sở y tế địa phương hay không, cũng chưa kiểm chứng.
 - **31.14**: ⚠️ Chưa kiểm chứng: mức trần tiền ký quỹ, mức trần tiền dịch vụ theo từng thị trường; chưa đọc nghị định, thông tư hướng dẫn.
 - **31.15**: ⚠️ Chưa kiểm chứng: thời hạn tự quyết toán thuế thu nhập cá nhân theo Luật Quản lý thuế 2025 (số 108/2025/QH15, hiệu lực 01/7/2026), và thủ tục nhận, bán ngoại tệ từ tiền lương nước ngoài tại ngân hàng Việt Nam; chưa đọc văn bản gốc.
 - **31.16**: ⚠️ Chưa kiểm chứng: mức vay tối đa, lãi suất, thời hạn vay hiện hành (Luật giao Chính phủ quy định, Điều 9 khoản 10); chưa đọc nghị định hướng dẫn. Không có cơ chế "ngân sách trả giúp một nửa lãi" giống Trung Quốc trong Luật.
