@@ -193,7 +193,7 @@ Chọn đường nào là việc của bạn. Chương này chỉ đưa hai th�
 > **🇻🇳 Ở Việt Nam**
 > - ⚠️ Chưa kiểm chứng: Việt Nam có cơ chế nền tảng đóng phí bảo đảm thương tật nghề nghiệp theo từng đơn như Trung Quốc hay không.
 > - Thứ gần nhất là **bảo hiểm tai nạn lao động theo hình thức tự nguyện** cho người lao động làm việc không theo hợp đồng lao động (Nghị định 143/2024/NĐ-CP ngày 01/11/2024).
-> - Người lao động tự đóng: **6%** lương tối thiểu vùng IV cho 6 tháng, hoặc **12%** cho 12 tháng. Nhà nước hỗ trợ 30% tiền đóng cho hộ nghèo, 25% cho hộ cận nghèo, 10% cho người khác (Nghị định 143/2024/NĐ-CP, Điều 11, 12). Nghị định 418/2026/NĐ-CP sửa một số thủ tục từ 05/01/2027, không đổi các mức này.
+> - Người lao động tự đóng: **6%** lương tối thiểu vùng IV cho 6 tháng, hoặc **12%** cho 12 tháng. Nhà nước hỗ trợ 30% tiền đóng cho người thuộc hộ nghèo, 25% cho người thuộc hộ cận nghèo (cả hai xét theo chuẩn nghèo của khu vực nông thôn), 10% cho người khác (Nghị định 143/2024/NĐ-CP, Điều 11, 12). Nghị định 418/2026/NĐ-CP sửa một số thủ tục từ 05/01/2027, không đổi các mức này.
 > *Nguồn VN:* [Nghị định 143/2024/NĐ-CP, Điều 11, 12 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-143-2024-nd-cp-43119.htm) · [Nghị định 418/2026/NĐ-CP (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-418-2026-nd-cp-471981.htm) · *Kiểm chứng ngày 24/12/2026*
 
 ### 13. Hai con đường gần như chốt được biên chế ngay hôm điền nguyện vọng thi đại học: sinh viên sư phạm công phí và sinh viên y theo địa chỉ, cái giá là 6 năm thực hiện cam kết

@@ -143,7 +143,7 @@ Các mục trong chương này chia theo chủ đề dưới đây, số trong n
 > **🇻🇳 Ở Việt Nam**
 > - Ba cách phòng trước dùng y nguyên: tắt thanh toán một chạm/không mật khẩu trên ví điện tử, đặt hạn mức giao dịch trong ứng dụng ngân hàng, gỡ thẻ đã lưu khỏi App Store, Google Play, TikTok.
 > - Người lớn tự tặng quà, nạp game thì ở Việt Nam cũng không có quy định riêng cho đòi lại. Tiền con chưa thành niên tiêu, xem mục 9.
-> - Game có giấy phép ở Việt Nam phải giới hạn giờ chơi của người dưới 18 tuổi: không quá **60 phút** mỗi trò chơi và **180 phút** mỗi ngày (Nghị định 147/2024/NĐ-CP, Điều 39 khoản 1 điểm e).
+> - Game có giấy phép ở Việt Nam phải giới hạn giờ chơi của người dưới 18 tuổi: không quá **60 phút** mỗi trò chơi và **180 phút** mỗi ngày cho mọi trò của cùng một công ty (Nghị định 147/2024/NĐ-CP, Điều 39 khoản 1 điểm e).
 > - ⚠️ Chưa kiểm chứng: số liệu chính thức về tổng chi tiêu cho game, livestream ở Việt Nam.
 > *Nguồn VN:* [Nghị định 147/2024/NĐ-CP, Điều 39 khoản 1 điểm e (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-147-2024-nd-cp-43155.htm) · [Nghị định 116/2026/NĐ-CP, Điều 12, 30 (Công báo)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-116-2026-nd-cp-469315.htm) · *Kiểm chứng ngày 24/12/2026*
 

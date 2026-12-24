@@ -207,7 +207,7 @@ Tự sinh bằng `node cong-cu/chua-kiem-chung.mjs`, đừng sửa tay. Yêu c�
 - **9.8**: ⚠️ Chưa kiểm chứng: quy định Việt Nam về mua bán SIM rác, SIM không chính chủ và mức phạt hành chính tương ứng.
 - **9.9**: ⚠️ Chưa kiểm chứng: Bộ luật Hình sự Việt Nam không có tội danh riêng "ném vật từ trên cao" như Trung Quốc; chưa đối chiếu được trách nhiệm bồi thường dân sự trong trường hợp này.
 - **9.10**: ⚠️ Chưa kiểm chứng: súng hơi, súng bắn bi, súng bắn đạn nhựa mua trên mạng được Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ 2024 (42/2024/QH15) xếp vào loại nào, và Việt Nam có ngưỡng kỹ thuật kiểu 1,8 J/cm² hay không.
-- **9.11**: ⚠️ Chưa kiểm chứng: drone dưới 0,25 kg ở Việt Nam có được miễn xin phép bay hay không, và thủ tục xin phép bay hiện hành.
+- **9.11**: ⚠️ Chưa kiểm chứng: thủ tục xin phép bay hiện hành.
 - **9.12**: ⚠️ Chưa kiểm chứng: mức xử phạt hành chính cho hành vi quay lén, lắp camera trong phòng người khác ở Việt Nam, và nguyên văn Điều 38 Bộ luật Dân sự 2015 (quyền về đời sống riêng tư).
 - **9.14**: ⚠️ Chưa kiểm chứng: lan rừng, thông đỏ ở Việt Nam thuộc nhóm nào trong danh mục thực vật rừng nguy cấp, quý, hiếm hiện hành; mức phạt hành chính khi ăn, mua bán thịt thú rừng chưa tới mức tội.
 - **9.15**: ⚠️ Chưa kiểm chứng: mức phạt hành chính cho hành vi đòi nợ bằng đe doạ, khủng bố tinh thần mà chưa tới mức tội; điều khoản cụ thể về thẩm quyền toà án theo Bộ luật Tố tụng dân sự 2015.
